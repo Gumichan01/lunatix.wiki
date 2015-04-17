@@ -1,0 +1,71 @@
+# Roadmap #
+
+
+ This is the TODO list of LunatiX-engine.
+
+
+
+ ## Features ##
+
+
+ ### General ###
+
+  * ~~Integrate a full SDL 2 support ~~
+  * ~~Make a Linux version of the engine~~
+
+
+ ### LX\_engine ###
+
+  * ~~create a header file including all important libraries~~
+  * ~~create a configuration system~~
+  * ~~Refactor all classes to get a well-organized source code~~
+
+
+ ### LX\_graphics ###
+
+  * ~~refactoring of some functions and classes~~
+  * ~~integrate the hardware accelerated API~~
+  * ~~integrate the texture features into the engine (conversion surface -> texture, texture creation from file)~~
+  * ~~Implement the windowed/fullscreen resolution~~
+  * Handle several windows
+  * manage a pixel (creation, display, ...)
+  * SDL\_surface creation and manipulation
+  * make an animation support
+  * make an OpenGL support while the SDL subsystems initialization.
+
+
+
+ ### LX\_TTF ###
+
+  * ~~LX\_TTF class must be a normal class~~
+  * ~~Create several constructors (with the file font, the color, and the size)~~
+  * ~~Load texture directly from the font file~~
+
+
+ ### LX\_Mixer ###
+
+  * ~~support volumes~~
+  * ~~manage samples and channels (basics)~~
+  * ~~create more constructors (with string, SDL\_Mixer object in parameters)~~
+  * ~~Refactor all modules~~
+  * ~~make the effects support (fading, panning, distance, 3D audio, stereo reverse)~~
+  * ~~Handle channels~~
+  * ~~Create a Chunk and a Music class~~
+
+
+
+ ### LX\_physics ###
+
+  * creates bodies ( with mass, friction, and other features)
+  * manage the gravity
+  * re-create a polygon class
+  * collision detection (~~point/AABB~~, ~~rectangle/rectangle~~, ~~circle/rectangle~~, ~~segment/rectancle~~, ~~segment/circle~~,polygon/circle, polygon/polygon, AABB/polygon )
+
+
+
+ ## Notes ##
+
+  * The SDL\_net plugin support will be made later. (in version 1.0 ?)
+
+
+
