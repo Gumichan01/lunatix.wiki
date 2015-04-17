@@ -1,18 +1,15 @@
 # Roadmap #
 
 
- This is the TODO list of LunatiX-engine.
+  * This is the TODO list of LunatiX-engine.
 
 
 
- ## Features
+ ### General
 
-
- ### General 
-
-  * ~~Integrate a full SDL 2 support### ~~
+  * ~~Integrate a full SDL 2 support~~
   * ~~Make a Linux version of the engine~~
-
+ ### General
 
  ### LX\_engine 
 
