@@ -5,23 +5,23 @@
 
 
 
- ## Features ##
+ ## Features
 
 
- ### General ###
+ ### General 
 
-  * ~~Integrate a full SDL 2 support ~~
+  * ~~Integrate a full SDL 2 support### ~~
   * ~~Make a Linux version of the engine~~
 
 
- ### LX\_engine ###
+ ### LX\_engine 
 
   * ~~create a header file including all important libraries~~
   * ~~create a configuration system~~
   * ~~Refactor all classes to get a well-organized source code~~
 
 
- ### LX\_graphics ###
+ ### LX\_graphics
 
   * ~~refactoring of some functions and classes~~
   * ~~integrate the hardware accelerated API~~
@@ -35,14 +35,14 @@
 
 
 
- ### LX\_TTF ###
+ ### LX\_TTF
 
   * ~~LX\_TTF class must be a normal class~~
   * ~~Create several constructors (with the file font, the color, and the size)~~
   * ~~Load texture directly from the font file~~
 
 
- ### LX\_Mixer ###
+ ### LX\_Mixer
 
   * ~~support volumes~~
   * ~~manage samples and channels (basics)~~
@@ -54,7 +54,7 @@
 
 
 
- ### LX\_physics ###
+ ### LX\_physics
 
   * creates bodies ( with mass, friction, and other features)
   * manage the gravity
@@ -63,7 +63,7 @@
 
 
 
- ## Notes ##
+ ## Notes
 
   * The SDL\_net plugin support will be made later. (in version 1.0 ?)
 
