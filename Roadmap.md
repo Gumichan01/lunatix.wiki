@@ -9,7 +9,8 @@
 
   * ~~Integrate a full SDL 2 support~~
   * ~~Make a Linux version of the engine~~
- ### General
+  
+
 
  ### LX\_engine 
 
@@ -28,7 +29,7 @@
   * manage a pixel (creation, display, ...)
   * SDL\_surface creation and manipulation
   * make an animation support
-  * make an OpenGL support while the SDL subsystems initialization.
+  * make an OpenGL support into the SDL subsystems initialization.
 
 
 
@@ -59,6 +60,13 @@
   * collision detection (~~point/AABB~~, ~~rectangle/rectangle~~, ~~circle/rectangle~~, ~~segment/rectancle~~, ~~segment/circle~~,polygon/circle, polygon/polygon, AABB/polygon )
 
 
+ ### LX\_Event
+ 
+  * Handle event (push, pop, peek,...)
+  * Handle Keyboard event
+  * Handle Joystick Event (connection, input,...)
+  
+  
 
  ## Notes
 
