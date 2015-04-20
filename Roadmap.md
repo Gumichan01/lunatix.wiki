@@ -12,12 +12,19 @@
   
 
 
- ### LX\_engine 
+ ### Overall 
 
   * ~~create a header file including all important libraries~~
   * ~~create a configuration system~~
   * ~~Refactor all classes to get a well-organized source code~~
 
+  
+  
+  ### LX_Configuration
+  
+  * Add OpenGL and Joystick support
+  * Refactor the class 
+  
 
  ### LX\_graphics
 
