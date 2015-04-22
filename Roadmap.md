@@ -23,7 +23,7 @@
   ### LX_Configuration
   
   * Add OpenGL and Joystick support
-  * Refactor the class 
+  * ~~Refactor the class (Clean the Lua part of the source code)~~ 
   
 
  ### LX\_graphics
