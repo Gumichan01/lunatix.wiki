@@ -70,11 +70,10 @@
 
 
 
- ### LX\_Event
+ ### LX\_Device
  
-  * Handle event (push, pop, peek,...)
-  * Handle Keyboard event
-  * Handle Joystick Event (connection, input,...)
+  * Handle Joystick
+  * Handle GameController
 
 
 
