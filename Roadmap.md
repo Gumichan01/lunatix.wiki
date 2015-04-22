@@ -1,7 +1,7 @@
 # Roadmap #
 
 
-  * This is the TODO list of LunatiX-engine.
+  * This is the TODO list of LunatiX Engine.
 
 
 
@@ -20,7 +20,7 @@
 
   
   
-  ### LX_Configuration
+ ### LX_Configuration
   
   * Add OpenGL and Joystick support
   * ~~Refactor the class (Clean the Lua part of the source code)~~ 
@@ -40,11 +40,13 @@
 
 
 
- ### LX\_TTF
+ ### LX\_TrueTypeFont
 
-  * ~~LX\_TTF class must be a normal class~~
+  * ~~Refactor LX\_TrueTypeFont to LX_Font~~
+  * ~~LX\_TrueTypeFont become a namaspace~~
   * ~~Create several constructors (with the file font, the color, and the size)~~
   * ~~Load texture directly from the font file~~
+
 
 
  ### LX\_Mixer
@@ -59,7 +61,7 @@
 
 
 
- ### LX\_physics
+ ### LX\_Physics
 
   * creates bodies ( with mass, friction, and other features)
   * manage the gravity
@@ -67,12 +69,24 @@
   * collision detection (~~point/AABB~~, ~~rectangle/rectangle~~, ~~circle/rectangle~~, ~~segment/rectancle~~, ~~segment/circle~~,polygon/circle, polygon/polygon, AABB/polygon )
 
 
+
  ### LX\_Event
  
   * Handle event (push, pop, peek,...)
   * Handle Keyboard event
   * Handle Joystick Event (connection, input,...)
+
+
+
+ ### LX\_Network
   
+  * Basic Initialization and shut down 
+  * Endianness support (little-endian and big-endian)
+  * Name Resolution (Host and IP adress)
+  * TCP sockets
+  * UDP sockets & UDP packets
+  * Work with multiple sockets at the same time (it is like select() in POSIX system)
+
   
 
  ## Notes
