@@ -31,11 +31,12 @@
   * ~~integrate the hardware accelerated API~~
   * ~~integrate the texture features into the engine (conversion surface -> texture, texture creation from file)~~
   * ~~Implement the windowed/fullscreen resolution~~
-  * IMPORTANT : Rebuild the module (It is a cruft)
+  * ~~IMPORTANT : Rebuild the module ~~
   * Handle several windows
   * manage a pixel (creation, display, ...)
-  * SDL\_surface creation and manipulation
-  * make an animation support
+  * SDL\_Surface creation and manipulation
+  * SDL\_Texture creation and manipulation
+  * make a basic animation support (rotation ?)
   * make an OpenGL support into the SDL subsystems initialization.
 
 
@@ -67,13 +68,7 @@
   * manage the gravity
   * re-create a polygon class
   * collision detection (~~point/AABB~~, ~~rectangle/rectangle~~, ~~circle/rectangle~~, ~~segment/rectancle~~, ~~segment/circle~~,polygon/circle, polygon/polygon, AABB/polygon )
-
-
-
- ### LX\_Device
- 
-  * Handle Joystick
-  * Handle GameController
+  * Particle engine
 
 
 
@@ -87,10 +82,36 @@
   * Work with multiple sockets at the same time (it is like select() in POSIX system)
 
   
+  
+  ### LX\_Device
+  
+  * Information about joysticks and game controllers (name, number of devices)
+  * Information about a game controller or a joystick
 
+  
+  
+  ### LX\_SystemInfo (Draft)
+  
+  * Get the system where your program is running
+  * Get number of CPU cores (logical cores)
+  * Get RAM value
+  
+
+  ### LX_Text (Draft)
+  
+   * Clipboard handling
+   * Text input
+  
+  
+  
  ## Notes
 
-  * The SDL\_net plugin support will be made later. (in version 1.0 ?)
-
+  * Version 0.3 : New refactored LX\_Graphics module + Multiple windows + basic OpenGL support
+  * Version 0.4 : Complete collision detection + Gravity + complete LX\_Device module 
+  * Version 0.5 : Surface and texture creation + Bodies + System information
+  * Version 0.6 : Animation + Particle engine
+  * Version 0.7 : Text handling + Network module
+  * It is possible the new major version will be released instead of version 0.7
+  
 
 
