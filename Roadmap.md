@@ -28,10 +28,10 @@
 
  ### LX\_graphics
 
-  * ~~refactoring of some functions and classes~~
   * ~~integrate the hardware accelerated API~~
   * ~~integrate the texture features into the engine (conversion surface -> texture, texture creation from file)~~
   * ~~Implement the windowed/fullscreen resolution~~
+  * IMPORTANT : Rebuild the module (It is a cruft)
   * Handle several windows
   * manage a pixel (creation, display, ...)
   * SDL\_surface creation and manipulation
