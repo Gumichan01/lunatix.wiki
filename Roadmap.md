@@ -31,7 +31,7 @@
   * ~~integrate the hardware accelerated API~~
   * ~~integrate the texture features into the engine (conversion surface -> texture, texture creation from file)~~
   * ~~Implement the windowed/fullscreen resolution~~
-  * ~~IMPORTANT : Rebuild the module ~~
+  * ~~IMPORTANT : Rebuild the module~~
   * Handle several windows
   * manage a pixel (creation, display, ...)
   * SDL\_Surface creation and manipulation
