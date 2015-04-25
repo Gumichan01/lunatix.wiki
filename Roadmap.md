@@ -22,7 +22,6 @@
   
  ### LX_Configuration
   
-  * Add OpenGL and Joystick support
   * ~~Refactor the class (Clean the Lua part of the source code)~~ 
   
 
@@ -32,7 +31,7 @@
   * ~~integrate the texture features into the engine (conversion surface -> texture, texture creation from file)~~
   * ~~Implement the windowed/fullscreen resolution~~
   * ~~IMPORTANT : Rebuild the module~~
-  * Handle several windows
+  * ~~Handle several windows~~
   * manage a pixel (creation, display, ...)
   * SDL\_Surface creation and manipulation
   * SDL\_Texture creation and manipulation
@@ -106,7 +105,8 @@
   
  ## Notes
 
-  * Version 0.3 : New refactored LX\_Graphics module + Multiple windows + basic OpenGL support
+  * Version 0.3 : New refactored LX\_Graphics module + Multiple windows
+  * Version 0.3.5 : Basic OpenGL support
   * Version 0.4 : Complete collision detection + Gravity + complete LX\_Device module 
   * Version 0.5 : Surface and texture creation + Bodies + System information
   * Version 0.6 : Animation + Particle engine
