@@ -32,11 +32,11 @@
   * ~~Implement the windowed/fullscreen resolution~~
   * ~~IMPORTANT : Rebuild the module~~
   * ~~Handle several windows~~
+  * ~~make an OpenGL support into the SDL subsystems initialization.~~
   * manage a pixel (creation, display, ...)
   * SDL\_Surface creation and manipulation
   * SDL\_Texture creation and manipulation
   * make a basic animation support (rotation ?)
-  * make an OpenGL support into the SDL subsystems initialization.
 
 
 
@@ -105,8 +105,7 @@
   
  ## Notes
 
-  * Version 0.3 : New refactored LX\_Graphics module + Multiple windows
-  * Version 0.3.5 : Basic OpenGL support
+  * Version 0.3 : New refactored LX\_Graphics module + Multiple windows + OpenGL support
   * Version 0.4 : Complete collision detection + Gravity + complete LX\_Device module 
   * Version 0.5 : Surface and texture creation + Bodies + System information
   * Version 0.6 : Animation + Particle engine
