@@ -105,8 +105,8 @@
   
  ## Notes
 
-  * Version 0.3 : New refactored LX\_Graphics module + Multiple windows + OpenGL support
-  * Version 0.4 : Complete collision detection + Gravity + complete LX\_Device module 
+  * Version 0.3 : New refactored LX\_Graphics module + Multiple windows + OpenGL support + LX\_Device module
+  * Version 0.4 : Complete collision detection + Gravity  
   * Version 0.5 : Surface and texture creation + Bodies + System information
   * Version 0.6 : Animation + Particle engine
   * Version 0.7 : Text handling + Network module
