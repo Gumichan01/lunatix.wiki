@@ -32,7 +32,7 @@
   * ~~Implement the windowed/fullscreen resolution~~
   * ~~IMPORTANT : Rebuild the module~~
   * ~~Handle several windows~~
-  * ~~make an OpenGL support into the SDL subsystems initialization.~~
+  * ~~make an OpenGL support into the SDL subsystems initialization~~
   * manage a pixel (creation, display, ...)
   * SDL\_Surface creation and manipulation
   * SDL\_Texture creation and manipulation
@@ -84,8 +84,8 @@
   
   ### LX\_Device
   
-  * Information about joysticks and game controllers (name, number of devices)
-  * Information about a game controller or a joystick
+  * ~~Information about joysticks and game controllers (name, number of devices)~~
+  * Information about a specific game controller or a joystick (buttons, Axis)
 
   
   
@@ -93,7 +93,7 @@
   
   * Get the system where your program is running
   * Get number of CPU cores (logical cores)
-  * Get RAM value
+  * Get the RAM value
   
 
   ### LX_Text (Draft)
@@ -106,10 +106,10 @@
  ## Notes
 
   * Version 0.3 : New refactored LX\_Graphics module + Multiple windows + OpenGL support + LX\_Device module
-  * Version 0.4 : Complete collision detection + Gravity  
-  * Version 0.5 : Surface and texture creation + Bodies + System information
-  * Version 0.6 : Animation + Particle engine
-  * Version 0.7 : Text handling + Network module
+  * Version 0.4 (Code name : Mario) : Complete collision detection + Gravity  
+  * Version 0.5 (Code name : Luigi) : Surface and texture creation + Bodies + System information
+  * Version 0.6 (Code name : Fox) : Animation + Particle engine
+  * Version 0.7 (Code name : Samus) : Text handling + Network module
   * It is possible the new major version will be released instead of version 0.7
   
 
