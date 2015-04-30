@@ -116,7 +116,7 @@
   
  ## Notes
 
-  * Version 0.3 : New refactored LX\_Graphics module + Multiple windows + OpenGL support + LX\_Device module
+  * ~~Version 0.3 : New refactored LX\_Graphics module + Multiple windows + OpenGL support + LX\_Device module~~
   * Version 0.4 (Code name : Mario) : Complete collision detection + Gravity + Error handling
   * Version 0.5 (Code name : Luigi) : Surface and texture creation + Bodies + System information
   * Version 0.6 (Code name : Fox) : Animation + Particle engine
