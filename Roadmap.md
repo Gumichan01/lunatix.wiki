@@ -33,6 +33,7 @@
   * ~~Rebuild the module~~
   * ~~Handle several windows~~
   * ~~make an OpenGL support into the SDL subsystems initialization~~
+  * Display a message box
   * manage a pixel (creation, display, ...)
   * SDL\_Surface creation and manipulation
   * SDL\_Texture creation and manipulation
@@ -87,6 +88,7 @@
   * ~~Information about joysticks and game controllers (name, number of devices)~~
   * ~~Information about a specific game controller or a joystick (buttons, Axis)~~
   * ~~Get a string format of the gamepad information~~
+  * ~~Handle the mouse cursor state (show, hide, get state)~~
 
   
   
