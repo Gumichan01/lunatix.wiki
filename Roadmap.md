@@ -30,7 +30,7 @@
   * ~~integrate the hardware accelerated API~~
   * ~~integrate the texture features into the engine (conversion surface -> texture, texture creation from file)~~
   * ~~Implement the windowed/fullscreen resolution~~
-  * ~~IMPORTANT : Rebuild the module~~
+  * ~~Rebuild the module~~
   * ~~Handle several windows~~
   * ~~make an OpenGL support into the SDL subsystems initialization~~
   * manage a pixel (creation, display, ...)
@@ -75,17 +75,18 @@
   
   * Basic Initialization and shut down 
   * Endianness support (little-endian and big-endian)
-  * Name Resolution (Host and IP adress)
+  * Name Resolution (Host and IP address)
   * TCP sockets
   * UDP sockets & UDP packets
-  * Work with multiple sockets at the same time (it is like select() in POSIX system)
+  * Work with multiple sockets at the same time (like select() does on POSIX systems)
 
   
   
   ### LX\_Device
   
   * ~~Information about joysticks and game controllers (name, number of devices)~~
-  * Information about a specific game controller or a joystick (buttons, Axis)
+  * ~~Information about a specific game controller or a joystick (buttons, Axis)~~
+  * ~~Get a string format of the gamepad information~~
 
   
   
@@ -98,15 +99,23 @@
 
   ### LX_Text (Draft)
   
-   * Clipboard handling
-   * Text input
+  * Clipboard handling
+  * Text input
+   
+   
+  ### LX\_Error
   
+  * Create an alias of SDL error handling functions (SDL_GetError, SDL_SetError, SDL_ClearError)
+  * Integrate these functions to existing functions
+
+
+ 
   
   
  ## Notes
 
   * Version 0.3 : New refactored LX\_Graphics module + Multiple windows + OpenGL support + LX\_Device module
-  * Version 0.4 (Code name : Mario) : Complete collision detection + Gravity  
+  * Version 0.4 (Code name : Mario) : Complete collision detection + Gravity + Error handling
   * Version 0.5 (Code name : Luigi) : Surface and texture creation + Bodies + System information
   * Version 0.6 (Code name : Fox) : Animation + Particle engine
   * Version 0.7 (Code name : Samus) : Text handling + Network module
