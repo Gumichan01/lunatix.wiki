@@ -66,9 +66,9 @@
 
   * creates bodies ( with mass, friction, and other features)
   * manage the gravity
-  * re-create a polygon class
+  * create a polygon class
   * ~~Optimize the collision detection between the segment and the circle~~
-  * collision detection (~~point/AABB~~, ~~rectangle/rectangle~~, ~~circle/rectangle~~, ~~segment/rectancle~~, ~~segment/circle~~,polygon/circle, polygon/polygon, AABB/polygon )
+  * collision detection (~~point/AABB~~, ~~rectangle/rectangle~~, ~~circle/rectangle~~, ~~segment/rectancle~~, ~~segment/circle~~, point/polygon, polygon/circle, polygon/polygon, AABB/polygon )
   * Particle engine
 
 
