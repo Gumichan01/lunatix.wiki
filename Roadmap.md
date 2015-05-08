@@ -14,8 +14,8 @@
 
  ### Overall 
 
-  * ~~create a header file including all important libraries~~
-  * ~~create a configuration system~~
+  * ~~Create a header file including all important libraries~~
+  * ~~Create a configuration system~~
   * ~~Refactor all classes to get a well-organized source code~~
 
   
@@ -27,17 +27,17 @@
 
  ### LX\_graphics
 
-  * ~~integrate the hardware accelerated API~~
-  * ~~integrate the texture features into the engine (conversion surface -> texture, texture creation from file)~~
+  * ~~Integrate the hardware accelerated API~~
+  * ~~Integrate the texture features into the engine (conversion surface -> texture, texture creation from file)~~
   * ~~Implement the windowed/fullscreen resolution~~
   * ~~Rebuild the module~~
   * ~~Handle several windows~~
-  * ~~make an OpenGL support into the SDL subsystems initialization~~
+  * ~~Make an OpenGL support into the SDL subsystems initialization~~
   * Display a message box
-  * manage a pixel (creation, display, ...)
+  * Manage a pixel (creation, display, ...)
   * SDL\_Surface creation and manipulation
   * SDL\_Texture creation and manipulation
-  * make a basic animation support (rotation ?)
+  * Make a basic animation support (rotation ?)
 
 
 
@@ -52,11 +52,11 @@
 
  ### LX\_Mixer
 
-  * ~~support volumes~~
-  * ~~manage samples and channels (basics)~~
-  * ~~create more constructors (with string, SDL\_Mixer object in parameters)~~
+  * ~~Support volumes~~
+  * ~~Manage samples and channels (basics)~~
+  * ~~Create more constructors (with string, SDL\_Mixer object in parameters)~~
   * ~~Refactor all modules~~
-  * ~~make the effects support (fading, panning, distance, 3D audio, stereo reverse)~~
+  * ~~Make the effects support (fading, panning, distance, 3D audio, stereo reverse)~~
   * ~~Handle channels~~
   * ~~Create a Chunk and a Music class~~
 
@@ -64,11 +64,12 @@
 
  ### LX\_Physics
 
-  * creates bodies ( with mass, friction, and other features)
-  * manage the gravity
-  * create a polygon class
+  * Creates bodies ( with mass, friction, and other features)
+  * Manage the gravity
+  * ~~Create a polygon class~~
+  * ~~Create a vector library (LX_Vector2D)~~
   * ~~Optimize the collision detection between the segment and the circle~~
-  * collision detection (~~point/AABB~~, ~~rectangle/rectangle~~, ~~circle/rectangle~~, ~~segment/rectancle~~, ~~segment/circle~~, point/polygon, polygon/circle, polygon/polygon, AABB/polygon )
+  * Collision detection (~~point/AABB~~, ~~rectangle/rectangle~~, ~~circle/rectangle~~, ~~segment/rectancle~~, ~~segment/circle~~, point/polygon, polygon/circle, polygon/polygon, AABB/polygon )
   * Particle engine
 
 
