@@ -69,7 +69,7 @@
   * ~~Create a polygon class~~
   * ~~Create a vector library (LX_Vector2D)~~
   * ~~Optimize the collision detection between the segment and the circle~~
-  * Collision detection (~~point/AABB~~, ~~rectangle/rectangle~~, ~~circle/rectangle~~, ~~segment/rectancle~~, ~~segment/circle~~, point/polygon, polygon/circle, polygon/polygon, AABB/polygon )
+  * Collision detection (~~point/AABB~~, ~~AABB/AABB~~, ~~circle/AABB~~, ~~segment/circle~~, point/polygon, polygon/circle, polygon/polygon, AABB/polygon )
   * Particle engine
 
 
