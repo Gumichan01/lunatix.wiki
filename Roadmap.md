@@ -37,7 +37,7 @@
   * Manage a pixel (creation, display, ...)
   * SDL\_Surface creation and manipulation
   * SDL\_Texture creation and manipulation
-  * Make a basic animation support (rotation ?)
+  * Make rotation support
 
 
 
@@ -119,11 +119,11 @@
  ## Notes
 
   * ~~Version 0.3 : New refactored LX\_Graphics module + Multiple windows + OpenGL support + LX\_Device module~~
-  * Version 0.4 (Code name : Mario) : Complete collision detection + Gravity + ~~Error handling~~
-  * Version 0.5 (Code name : Luigi) : Surface and texture creation + Bodies + System information
-  * Version 0.6 (Code name : Fox) : Animation + Particle engine
+  * Version 0.4 (Code name : Mario) : ~~Complete collision detection~~ + Hitbox movement + Sprite rotation + System Information + ~~Error handling~~
+  * Version 0.5 (Code name : Luigi) : Surface and texture handling + Message Box
+  * Version 0.6 (Code name : Fox) : Particle engine + Bodies + Gravity
   * Version 0.7 (Code name : Samus) : Text handling + Network module
   * It is possible the new major version will be released instead of version 0.7
-  
+ 
 
 
