@@ -69,7 +69,7 @@
   * ~~Create a polygon class~~
   * ~~Create a vector library (LX_Vector2D)~~
   * ~~Optimize the collision detection between the segment and the circle~~
-  * Collision detection system
+  * ~~Collision detection system~~
   * Particle engine
 
 
