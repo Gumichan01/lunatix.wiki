@@ -37,7 +37,7 @@
   * Manage a pixel (creation, display, ...)
   * SDL\_Surface creation and manipulation
   * SDL\_Texture creation and manipulation
-  * Make rotation support
+  * Sprite rotation
 
 
 
@@ -70,6 +70,7 @@
   * ~~Create a vector library (LX_Vector2D)~~
   * ~~Optimize the collision detection between the segment and the circle~~
   * ~~Collision detection system~~
+  * ~~Movement of bounding boxes~~
   * Particle engine
 
 
@@ -119,7 +120,7 @@
  ## Notes
 
   * ~~Version 0.3 : New refactored LX\_Graphics module + Multiple windows + OpenGL support + LX\_Device module~~
-  * Version 0.4 (Code name : Mario) : ~~Complete collision detection~~ + Hitbox movement + Sprite rotation + System Information + ~~Error handling~~
+  * Version 0.4 (Code name : Mario) : ~~Complete collision detection~~ + ~~Hitbox movement~~ + Sprite rotation + System Information + ~~Error handling~~
   * Version 0.5 (Code name : Luigi) : Surface and texture handling + Message Box
   * Version 0.6 (Code name : Fox) : Particle engine + Bodies + Gravity
   * Version 0.7 (Code name : Samus) : Text handling + Network module
