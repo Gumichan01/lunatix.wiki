@@ -37,7 +37,7 @@
   * Manage a pixel (creation, display, ...)
   * SDL\_Surface creation and manipulation
   * SDL\_Texture creation and manipulation
-  * Sprite rotation
+  * ~~Sprite rotation~~
 
 
 
