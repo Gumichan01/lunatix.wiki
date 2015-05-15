@@ -95,7 +95,7 @@
 
   
   
-  ### LX\_SystemInfo (Draft)
+  ### LX\_SystemInfo
   
   * Get the system where your program is running
   * Get number of CPU cores (logical cores)
