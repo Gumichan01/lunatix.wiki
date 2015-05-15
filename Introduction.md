@@ -11,7 +11,7 @@
  LunatiX Engine contains these following libraries:
 
   * LX\_Graphics : a 2D library based on SDL and SDL\_Image
-  * LX\_TrueTypeFont : a True Type Font (TTF) library based on SDL\_TTF
-  * LX\_Mixer : a mix library using SDL\_Mixer
-  * LX\_Physics : a physics engine
+  * LX\_TrueTypeFont : a True Type Font (TTF) module based on SDL\_TTF
+  * LX\_Mixer : a mix module using SDL\_Mixer
+  * LX\_Physics : a physics module
 
