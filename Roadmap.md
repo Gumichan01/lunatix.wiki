@@ -97,9 +97,9 @@
   
   ### LX\_SystemInfo
   
-  * Get the system where your program is running
-  * Get number of CPU cores (logical cores)
-  * Get the RAM value
+  * ~~Get the system where your program is running~~
+  * ~~Get number of CPU cores (logical cores)~~
+  * Get the RAM value (FIXME)
   
 
   ### LX_Text (Draft)
