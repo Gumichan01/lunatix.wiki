@@ -100,6 +100,7 @@
   * ~~Get the system where your program is running~~
   * ~~Get number of CPU cores (logical cores)~~
   * ~~Get the RAM value ~~
+  * ~~Get a list of different displays~~
   
 
   ### LX_Text (Draft)
@@ -110,7 +111,7 @@
    
   ### LX\_Error
   
-  * ~~Create an alias of SDL error handling functions (SDL_GetError, SDL_SetError)~~
+  * ~~Create an alias of SDL error handling functions (SDL\_GetError, SDL\_SetError)~~
   * ~~Integrate these functions to existing functions~~
 
 
