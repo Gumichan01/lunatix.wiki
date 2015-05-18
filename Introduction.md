@@ -1,9 +1,9 @@
 # LunatiX-engine #
 
- LunatiX Engine is a SDL2-based game engine. 
+ LunatiX Engine is a SDL2-based game engine.
  It can be used for open-source or commercial games thanks to the [zlib/libpng license](http://opensource.org/licenses/Zlib).
 
- Lunatix engine works on Windows and Linux systems.
+ Lunatix engine works on Windows and Linux systems (possibly on MAC OS).
 
 
 ## Details ##
