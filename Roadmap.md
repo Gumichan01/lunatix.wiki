@@ -117,8 +117,8 @@
 
   ### LX\_Random
 
-  * Xorshift* generator
-  * Add the stadard C pseudorandom generator support
+  * ~~Xorshift* generator~~
+  * ~~Add the stadard C pseudorandom generator support~~
  
   
   
