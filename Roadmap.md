@@ -71,7 +71,7 @@
   * ~~Optimize the collision detection between the segment and the circle~~
   * ~~Collision detection system~~
   * ~~Movement of bounding boxes~~
-  * Particle engine
+  * ~~Particle engine~~
 
 
 
@@ -118,15 +118,15 @@
   ### LX\_Random
 
   * ~~Xorshift* generator~~
-  * ~~Add the stadard C pseudorandom generator support~~
+  * ~~Add the standard C pseudorandom generator support~~
  
   
   
  ## Notes
 
   * ~~Version 0.3 : New refactored LX\_Graphics module + Multiple windows + OpenGL support + LX\_Device module~~
-  * ~~Version 0.4 (Code name : Mario) - Complete collision detection + Hitbox movement + Sprite rotation + Error handling + System Information~~
-  * Version 0.5 (Code name : Luigi) : Particle engine + Pseudorandom number generator
+  * ~~Version 0.4 (Code name : Mario) : Complete collision detection + Hitbox movement + Sprite rotation + Error handling + System Information~~
+  * Version 0.5 (Code name : Luigi) : ~~ Particle engine~~ + ~~Pseudorandom number generator~~ (Coming soon)
   * Version 0.6 (Code name : Link) : Surface and texture handling + Message Box
   * Version 0.7 (Code name : Fox) : Bodies + Gravity
   * Version 0.8 (Code name : Samus) : Text handling + Network module
