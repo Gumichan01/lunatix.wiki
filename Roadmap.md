@@ -5,14 +5,14 @@
 
 
 
- ### General
+  ### General
 
   * ~~Integrate a full SDL 2 support~~
   * ~~Make a Linux version of the engine~~
   
 
 
- ### Overall 
+  ### Overall 
 
   * ~~Create a header file including all important libraries~~
   * ~~Create a configuration system~~
@@ -20,12 +20,12 @@
 
   
   
- ### LX_Configuration
+  ### LX_Configuration
   
   * ~~Refactor the class (Clean the Lua part of the source code)~~ 
   
 
- ### LX\_graphics
+  ### LX\_graphics
 
   * ~~Integrate the hardware accelerated API~~
   * ~~Integrate the texture features into the engine (conversion surface -> texture, texture creation from file)~~
@@ -41,7 +41,7 @@
 
 
 
- ### LX\_TrueTypeFont
+  ### LX\_TrueTypeFont
 
   * ~~Refactor LX\_TrueTypeFont to LX_Font~~
   * ~~LX\_TrueTypeFont become a namaspace~~
@@ -50,7 +50,7 @@
 
 
 
- ### LX\_Mixer
+  ### LX\_Mixer
 
   * ~~Support volumes~~
   * ~~Manage samples and channels (basics)~~
@@ -62,7 +62,7 @@
 
 
 
- ### LX\_Physics
+  ### LX\_Physics
 
   * Creates bodies ( with mass, friction, and other features)
   * Manage the gravity
@@ -75,7 +75,7 @@
 
 
 
- ### LX\_Network
+  ### LX\_Network
   
   * Basic Initialization and shut down 
   * Endianness support (little-endian and big-endian)
@@ -121,18 +121,19 @@
   * ~~Add the standard C pseudorandom generator support~~
  
 
-  ### LX_FileMemory
+  ### LX_FileIO
 
-  * Open and close a file
-  * Store the content in SDL_RWops
-  * (DRAFT) Read and write files
-  
-  
- ## Notes
+  * ~~Open and close a file~~
+  * ~~Store the content in SDL_RWops~~
+  * ~~Read and write files~~
+  * Create a buffer of a file (LX_FileBuffer) 
+
+
+  ## Notes
 
   * ~~Version 0.3 : New refactored LX\_Graphics module + Multiple windows + OpenGL support + LX\_Device module~~
   * ~~Version 0.4 (Code name : Mario) : Complete collision detection + Hitbox movement + Sprite rotation + Error handling + System Information~~
-  * Version 0.5 (Code name : Luigi) : ~~ Particle engine~~ + ~~Pseudorandom number generator~~ + Load files in memory (open/close and read/write)
+  * Version 0.5 (Code name : Luigi) : ~~ Particle engine~~ + ~~Pseudorandom number generator~~ + I/O file library + File buffering
   * Version 0.6 (Code name : Link) : Surface and texture handling + Message Box
   * Version 0.7 (Code name : Fox) : Bodies + Gravity
   * Version 0.8 (Code name : Samus) : Text handling + Network module
