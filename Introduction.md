@@ -13,7 +13,7 @@
 
  * LX\_Graphics : a 2D library based on SDL_Image (supporting JPEG, PNG, GIF, ...)
  * LX\_TrueTypeFont : The True Type Font (TTF) library based on SDL_TTF
- * LX\_Mixer : The mix library based on SDL_Mixer (supporting MP3, OGG Vorbis, WMA, WAV, ...)
+ * LX\_Mixer : The mix library based on SDL_Mixer (supporting MP3, OGG Vorbis, WMA, WAV,...)
  * LX\_Physics : The physics engine
 
  LunatiX Engine also contains these modules
