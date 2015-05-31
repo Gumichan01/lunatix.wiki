@@ -11,19 +11,18 @@
 
  LunatiX Engine contains these following libraries: 
 
-  * LX\_Graphics : a 2D library based on SDL_Image (supporting JPEG, PNG, GIF, ...)
-  * LX\_TrueTypeFont : The True Type Font (TTF) library based on SDL_TTF
-  * LX\_Mixer : The mix library based on SDL_Mixer (supporting MP3, OGG Vorbis, WMA, WAV, ...)
-  * LX\_Physics : The physics engine
- 
+ * LX\_Graphics : a 2D library based on SDL_Image (supporting JPEG, PNG, GIF, ...)
+ * LX\_TrueTypeFont : The True Type Font (TTF) library based on SDL_TTF
+ * LX\_Mixer : The mix library based on SDL_Mixer (supporting MP3, OGG Vorbis, WMA, WAV, ...)
+ * LX\_Physics : The physics engine
+
  LunatiX Engine also contains these modules
- 
-  * LX\_Device : The information library about Gamepads
-  * LX\_SystemInfo : The System information library
-  * LX\_Random : The Random Number Generator (RNG) library
-  * LX\_ParticleSystem : The particle system
-  * LX\_FileIO : The FileIO library
+
+ * LX\_Device : The information library about Gamepads
+ * LX\_SystemInfo : The System information library
+ * LX\_Random : The Random Number Generator (RNG) library
+ * LX\_ParticleSystem : The particle system
+ * LX\_FileIO : The FileIO library
 
 
  The engine works on Windows and Linux system.
-
