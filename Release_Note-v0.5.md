@@ -18,23 +18,23 @@ This window is defined by the ID. The ID is just a reference to a window stored
 in the Window manager. So, to use the particle system, you need to store the  
 windows you create to use a particle system on it into the window manager.  
  
- - The random number generator (RNG) is a library that provide two RNGs : 
+ - The random number generator (RNG) is a library that provides two RNGs : 
    1. The Xorshift* RNG
    2. The standard C RNG
  
  Be careful : do not forget to initialize the RNGs. Please take a look on the reference  
 
- - The Input/Output file library provide a simple tool to handle any files.  
+ - The Input/Output file library provides a simple tool to handle any files.  
 You can do basic operation on files like read/write/seek/tell, and even  
 try to retrieve a SDL_Surface from the file if the content refers to an image.  
 
  - The file buffering is a specific abstraction of the Input/Output file library.  
 It allows you to retrieve the content of a file and store data in memory.  
-The buffer you rerieved is not writable or readable. However, you can get  
-a SDL\_Surface, a TTF\_Font, or a Mix\_Chunk from that.  
+The buffer you rerieved is not directly writable or readable to keep the data encapsulation.  
+However, you can get a SDL\_Surface, a TTF\_Font, or a Mix\_Chunk from that buffer.  
 Thanks to the file buffering, you can store an asset in memory and load it many  
-times. This is more efficient because you do not need to read a file directly on  
-the hard disk each time.
+times. This is more efficient because you do not need to retrieve a data directly on  
+a file stored in the hard disk each time.
 
 
 ## Changes ##
@@ -44,8 +44,7 @@ you call drawShadedText.
 See Commit [b73f5ca] (https://github.com/Gumichan01/lunatix-engine/commit/b73f5cae50c4753d63d8a7a2b66abe8c6fdddd98)
  
  - LX_TrueTypeFont was improved, now it uses the file buffering to load  
-the font file once and only work with the buffer. It is more efficient than  
-use diretly the file on the hard disk to display a text.  
+the font file once and only works with the buffer. It is more efficient to display a text.  
 
  - The dependency graph of the engine was completely refactored to avoid  
 redondant inclusions and lightly improve the time of compilation.
