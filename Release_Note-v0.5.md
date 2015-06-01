@@ -18,9 +18,9 @@ This window is defined by the ID. The ID is just a reference to a window stored
 in the Window manager. So, to use the particle system, you need to store the  
 windows you create to use a particle system on it into the window manager.  
  
- - The random number generator (RNG) is a library that provides two RNGs : 
-   1. The Xorshift* RNG
-   2. The standard C RNG
+ - The random number generator (RNG) is a library that provides two RNGs :
+- The Xorshift* RNG
+- The standard C RNG
  
  Be careful : do not forget to initialize the RNGs. Please take a look on the reference  
 
