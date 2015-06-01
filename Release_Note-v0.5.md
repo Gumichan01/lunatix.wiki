@@ -1,4 +1,4 @@
-# LunatiX Engine - Release notes (DRAFT) #
+# LunatiX Engine - Release note #
 
 ## New features ##
 

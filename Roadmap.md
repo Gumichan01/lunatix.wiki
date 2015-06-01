@@ -99,7 +99,7 @@
 
  * ~~Get the system where your program is running~~
  * ~~Get number of CPU cores (logical cores)~~
- * ~~Get the RAM value ~~
+ * ~~Get the RAM value~~
  * ~~Get a list of different displays~~
 
 
