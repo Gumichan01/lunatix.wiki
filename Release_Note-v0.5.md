@@ -47,14 +47,25 @@ See Commit [b73f5ca] (https://github.com/Gumichan01/lunatix-engine/commit/b73f5c
 the font file once and only works with the buffer. It is more efficient to display a text.  
 
  - The dependency graph of the engine was completely refactored to avoid  
-redondant inclusions and lightly improve the time of compilation.
+redondant inclusions and lightly improve the time of compilation.  
+
+ - The minimum version of SDL2 changed. Now you need SDL 2.0.3.
 
 
+## Other changes ##
 
+ - (v0.4) Some functions in LX_Font was refactored. So you will have *drawSomething()* instead of *draw_Something()*  
+See Commit [a690ebe] (https://github.com/Gumichan01/lunatix-engine/commit/a690ebe2e20bb6acbb0398cda461765e6c0b0250)  
 
+ - (v0.4) Integrated a simple error handling and system information.  
 
+ - (v0.4) Improved the physics engine. It handles a complete collision detection  
+ and movement.  
+ 
+ - (v0.4) Added a rotation support in the renderer.  
 
+ - (v0.3) A basic OpenGL loading support. Well, you can just load the library with the engine.  
 
-
+ - (v0.3) Multiple windows support.  
 
 
