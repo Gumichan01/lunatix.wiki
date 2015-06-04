@@ -33,7 +33,7 @@
  * ~~Rebuild the module~~
  * ~~Handle several windows~~
  * ~~Make an OpenGL support into the SDL subsystems initialization~~
- * Display a message box
+ * ~~Display a message box~~
  * Manage a pixel (creation, display, ...)
  * SDL\_Surface creation and manipulation
  * SDL\_Texture creation and manipulation
