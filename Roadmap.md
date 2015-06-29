@@ -80,18 +80,15 @@
  * ~~Information about a specific game controller or a joystick (buttons, Axis)~~
  * ~~Get a string format of the gamepad information~~
  * ~~Handle the mouse cursor state (show, hide, get state)~~
- * Make a class that handles a gamepad (game controller or joystick)
+ * ~~Make a class that handles a gamepad (game controller or joystick)~~
 
 
   ### LX_Gamepad
 
- Some gamepads can be recognized as game controller on a specific platform, 
-and a joystick on another one. LX_Gamepad will implement a gamepad that will  
-be used on any platform.        
-
- * Implement the game controller and the joystick in the same class
- * According to the kind of gamepad, do some specific operations
- * Open/Close the gamepad
+ * ~~Implement the game controller and the joystick in the same class~~
+ * ~~According to the kind of gamepad, do some specific operations~~
+ * ~~Open/Close the gamepad~~
+ * Integrate the force feddback system
 
 
   ### LX\_SystemInfo
@@ -138,7 +135,7 @@ be used on any platform.
  * ~~Version 0.3 : New refactored LX\_Graphics module + Multiple windows + OpenGL support + LX\_Device module~~
  * ~~Version 0.4 (Code name : Mario) : Complete collision detection + Hitbox movement + Sprite rotation + Error handling + System Information~~
  * ~~Version 0.5 (Code name : Luigi) : Particle engine + Pseudorandom number generator + I/O file library + File buffering~~
- * Version 0.6 (Code name : Link) : Surface and texture handling + ~~Message Box~~ + ~~Version of the engine~~ + Gamepad handling
+ * Version 0.6 (Code name : Link) : Surface and texture handling + ~~Message Box~~ + ~~Version of the engine~~ + ~~Gamepad handling~~ + Force feedback
  * Version 0.7 (Code name : Fox) : Bodies + Gravity
  * Version 0.8 (Code name : Samus) : Text handling + Network module
  * It is possible the new major version will be released instead of version 0.8
