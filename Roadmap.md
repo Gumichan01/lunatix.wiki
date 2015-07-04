@@ -144,8 +144,8 @@
  * ~~Version 0.4 (Code name : Mario) : Complete collision detection + Hitbox movement + Sprite rotation + Error handling + System Information~~
  * ~~Version 0.5 (Code name : Luigi) : Particle engine + Pseudorandom number generator + I/O file library + File buffering~~
  * Version 0.6 (Code name : Link) : ~~Message Box~~ + ~~Version of the engine~~ + ~~Gamepad handling~~ + Force feedback
- * Version 0.7 (Code name : Fox) : Surface and texture handling + Bodies + Gravity
- * Version 0.8 (Code name : Samus) : Text handling + Network module
+ * Version 0.7 (Code name : Fox) : Bodies + Gravity
+ * Version 0.8 (Code name : Samus) : Text handling + Network module + SDL 2.0.4 support
  * It is possible the new major version will be released instead of version 0.8
  
 
