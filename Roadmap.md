@@ -37,9 +37,9 @@
  * ~~LX\_TrueTypeFont become a namaspace~~
  * ~~Create several constructors (with the file font, the color, and the size)~~
  * ~~Load texture directly from the font file~~
- * #BUG Fix a bug in sizeOfText. The size of the text is based on the default  
+ * ~~#BUG Fix a bug in sizeOfText. The size of the text is based on the default  
 size of the text, not on the size specified by the user when he calls  
-a drawText function.
+a drawText function.~~
 
 
   ### LX\_Mixer
