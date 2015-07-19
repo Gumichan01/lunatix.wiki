@@ -27,7 +27,7 @@
  * ~~Make an OpenGL support into the SDL subsystems initialization~~
  * ~~Display a message box~~
  * Manage a pixel (creation, display, ...)
- * SDL\_Surface and SDL\_Texture creation and manipulation
+ * SDL\_Surface and SDL\_Texture creation and manipulation ?
  * ~~Sprite rotation~~
 
 
@@ -106,7 +106,7 @@ a drawText function.~~
  * ~~Get a list of different displays~~
 
 
-  ### LX_Text (Draft)
+  ### LX_Text
 
  * Clipboard handling
  * Text input
