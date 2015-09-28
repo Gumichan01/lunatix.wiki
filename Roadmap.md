@@ -63,16 +63,6 @@ a drawText function.~~
  * ~~Particle engine~~
 
 
-  ### LX\_Network
-  
- * Basic Initialization and shut down 
- * Endianness support (little-endian and big-endian)
- * Name Resolution (Host and IP address)
- * TCP sockets
- * UDP sockets & UDP packets
- * Work with multiple sockets at the same time (like select() does on POSIX systems)
-
-
   ### LX\_Device
 
  * ~~Information about joysticks and game controllers (name, number of devices)~~
@@ -106,12 +96,6 @@ a drawText function.~~
  * ~~Get a list of different displays~~
 
 
-  ### LX_Text
-
- * Clipboard handling
- * Text input
-
-
   ### LX\_Error
 
  * ~~Create an alias of SDL error handling functions (SDL\_GetError, SDL\_SetError)~~
@@ -136,12 +120,31 @@ a drawText function.~~
  
  * ~~Get the version of the engine~~
 
- 
+  ### LX\_Network
+  
+ * Basic Initialization and shut down 
+ * Endianness support (little-endian and big-endian)
+ * Name Resolution (Host and IP address)
+ * TCP sockets
+ * UDP sockets & UDP packets
+ * Work with multiple sockets at the same time (like select() does on POSIX systems)
+
+
+  ### LX_Text
+
+ * Clipboard handling
+ * Text input
+
+
+  ### LX_Window (Update)
+
+ * Screenshot of the window
+
   ## Notes
 
- * ~~Version 0.3 : New refactored LX\_Graphics module + Multiple windows + OpenGL support + LX\_Device module~~
+ * ~~Version 0.3 : New LX\_Graphics module + Multiple windows + OpenGL loading support + LX\_Device module~~
  * ~~Version 0.4 (Code name : Mario) : Complete collision detection + Hitbox movement + Sprite rotation + Error handling + System Information~~
- * ~~Version 0.5 (Code name : Luigi) : Particle engine + Pseudorandom number generator + I/O file library + File buffering~~
+ * ~~Version 0.5 (Code name : Luigi) : Particle engine + Pseudo random number generator + I/O file library + File buffering~~
  * ~~Version 0.6 (Code name : Link) : Message Box + Version of the engine + Gamepad handling + Force feedback~~
  * Version 0.7 (Code name : Fox) : Text input + Clipboard handling + SDL 2.0.4 support + Multithreading
  * Version 0.8 (Code name : Samus) : Network module 
