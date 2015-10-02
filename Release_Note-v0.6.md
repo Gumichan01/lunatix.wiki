@@ -24,7 +24,7 @@ haptic effects on your gamepad.
 
 ## FIXES
 
- - Fix a bug in sizeOFText() from LX_TrueTypeFont
+ - Fixed a bug in sizeOFText() from LX_TrueTypeFont
 
 
 
