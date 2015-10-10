@@ -138,7 +138,7 @@ a drawText function.~~
 
   ### LX_Window (Update)
 
- * Screenshot of the window
+ * ~~Screenshot of the window~~
 
   ## Notes
 
