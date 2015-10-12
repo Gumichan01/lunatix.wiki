@@ -78,7 +78,7 @@ a drawText function.~~
  * ~~According to the kind of gamepad, do some specific operations~~
  * ~~Open/Close the gamepad~~
  * ~~Integrate the force feedback system~~
-
+ * Get The battery level of a joystick (Required: SDL 2.0.4. See this [commit] (http://hg.libsdl.org/SDL/rev/26b595dea221))
 
   ### LX_Haptic
 
@@ -108,7 +108,7 @@ a drawText function.~~
  * ~~Add the standard C pseudorandom generator support~~
  
 
-  ### LX_FileIO
+  ### LX\_FileIO
 
  * ~~Open and close a file~~
  * ~~Store the content in SDL_RWops~~
@@ -116,7 +116,7 @@ a drawText function.~~
  * ~~Create a buffer of a file~~
 
 
-  ### LX_Version
+  ### LX\_Version
  
  * ~~Get the version of the engine~~
 
@@ -130,15 +130,11 @@ a drawText function.~~
  * Work with multiple sockets at the same time (like select() does on POSIX systems)
 
 
-  ### LX_Text
+  ### LX\_Text
 
  * Clipboard handling
  * Text input
 
-
-  ### LX_Window (Update)
-
- * ~~Screenshot of the window~~
 
   ## Notes
 
