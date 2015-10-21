@@ -142,9 +142,20 @@ a drawText function.~~
  * ~~Version 0.4 (Code name : Mario) : Complete collision detection + Hitbox movement + Sprite rotation + Error handling + System Information~~
  * ~~Version 0.5 (Code name : Luigi) : Particle engine + Pseudo random number generator + I/O file library + File buffering~~
  * ~~Version 0.6 (Code name : Link) : Message Box + Version of the engine + Gamepad handling + Force feedback~~
- * Version 0.7 (Code name : Fox) : Text input + Clipboard handling + SDL 2.0.4 support + Multithreading
- * Version 0.8 (Code name : Samus) : Network module 
- * It is possible the new major version will be released instead of version 0.8
+ * Version 0.7 (Code name : Falco) : VSync + screenshot + LX_Physics refactoring
+ * Version 0.8 (Code name : Fox) : Text input + Clipboard handling + SDL 2.0.4 support + Multithreading
+ * Version 0.9 (Code name : Samus) : Network module 
+ * It is possible the new major version will be released instead of version 0.9
  
+
+  ### Notes on Version 0.7
+  
+ * VSync done
+ * screenshot done
+ * LX_Physics refactoring (operators on LX\_Vector2D, LX\_Point, LX\_CIrcle)
+ * The source must follow the C++11 standard
+ * Refactoring of all class constructors (remove init())
+
+
 
 
