@@ -150,12 +150,8 @@ a drawText function.~~
 
   ### Notes on Version 0.7
   
- * VSync done
- * screenshot done
+ * VSync was implemented.
+ * It is possible to take a screenshot.
  * LX_Physics refactoring (operators on LX\_Vector2D, LX\_Point, LX\_CIrcle)
- * The source must follow the C++11 standard
- * Refactoring of all class constructors (remove init())
-
-
-
+ * The source will be compilabble using the C++11 standard
 
