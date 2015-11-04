@@ -78,7 +78,7 @@ a drawText function.~~
  * ~~According to the kind of gamepad, do some specific operations~~
  * ~~Open/Close the gamepad~~
  * ~~Integrate the force feedback system~~
- * Get the battery level of a joystick (Required: SDL 2.0.4. See this [commit] (http://hg.libsdl.org/SDL/rev/26b595dea221))
+ * Get The battery level of a joystick (Required: SDL 2.0.4. See this [commit] (http://hg.libsdl.org/SDL/rev/26b595dea221))
 
   ### LX_Haptic
 
@@ -152,6 +152,6 @@ a drawText function.~~
   
  * VSync was implemented.
  * It is possible to take a screenshot.
- * LX\_Physics refactoring (operators on LX\_Vector2D, LX\_Point, LX\_CIrcle)
- * The source will be compilabble using the C++11 standard
+ * LX_Physics refactoring (operators on LX\_Vector2D, LX\_Point, LX\_CIrcle)
+ * The source is compilabble using the C++11 standard (on Windows, to do on linux)
 
