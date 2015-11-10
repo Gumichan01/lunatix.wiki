@@ -8,6 +8,9 @@
   ### General
 
  * ~~Integrate a full SDL 2 support~~
+ * ~~Clang support on Linux.~~
+ * ~~C++11 standard support~~
+ * Visual C++ support on Windows
  * SDL 2.0.4 integration
 
 
@@ -27,7 +30,7 @@
  * ~~Make an OpenGL support into the SDL subsystems initialization~~
  * ~~Display a message box~~
  * Manage a pixel (creation, display, ...)
- * SDL\_Surface and SDL\_Texture creation and manipulation ?
+ * SDL\_Surface and SDL\_Texture creation and manipulation?
  * ~~Sprite rotation~~
 
 
@@ -37,9 +40,6 @@
  * ~~LX\_TrueTypeFont become a namaspace~~
  * ~~Create several constructors (with the file font, the color, and the size)~~
  * ~~Load texture directly from the font file~~
- * ~~#BUG Fix a bug in sizeOfText. The size of the text is based on the default  
-size of the text, not on the size specified by the user when he calls  
-a drawText function.~~
 
 
   ### LX\_Mixer
@@ -153,5 +153,5 @@ a drawText function.~~
  * VSync was implemented.
  * It is possible to take a screenshot.
  * LX_Physics refactoring (operators on LX\_Vector2D, LX\_Point, LX\_Circle)
- * The source can be comiled using the C++11 standard (on Windows with MinGW/gcc 4.7.1, on Linux with clang 3.4+ and g++ 4.7+)
+ * The source can be compiled using the C++11 standard (on Windows with MinGW/gcc 4.7.1, on Linux with clang 3.4+ and g++ 4.7+)
 
