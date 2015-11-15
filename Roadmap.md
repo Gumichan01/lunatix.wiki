@@ -1,7 +1,7 @@
 # Roadmap #
 
 
-  * This is the TODO list of LunatiX Engine.
+  * This is the TODO list of the LunatiX Engine.
 
 
 
@@ -29,9 +29,9 @@
  * ~~Handle several windows~~
  * ~~Make an OpenGL support into the SDL subsystems initialization~~
  * ~~Display a message box~~
+ * ~~Sprite rotation~~
  * Manage a pixel (creation, display, ...)
  * SDL\_Surface and SDL\_Texture creation and manipulation?
- * ~~Sprite rotation~~
 
 
   ### LX\_TrueTypeFont
@@ -142,16 +142,9 @@
  * ~~Version 0.4 (Code name : Mario) : Complete collision detection + Hitbox movement + Sprite rotation + Error handling + System Information~~
  * ~~Version 0.5 (Code name : Luigi) : Particle engine + Pseudo random number generator + I/O file library + File buffering~~
  * ~~Version 0.6 (Code name : Link) : Message Box + Version of the engine + Gamepad handling + Force feedback~~
- * Version 0.7 (Code name : Falco) : ~~VSync~~ + ~~screenshot~~ + LX_Physics refactoring + C++11 standard + refactored source code
+ * Version 0.7 (Code name : Falco) : ~~VSync~~ + ~~screenshot~~ + ~~LX_Physics refactoring~~ + ~~C++11 standard~~
  * Version 0.8 (Code name : Fox) : Text input + Clipboard handling + Multithreading
  * Version 0.9 (Code name : Samus) : Network module + SDL 2.0.4 support
- * The first major version will have all of these previous features 
  
 
-  ### Notes on Version 0.7
-  
- * VSync was implemented.
- * It is possible to take a screenshot.
- * LX_Physics refactoring (operators on LX\_Vector2D, LX\_Point, LX\_Circle)
- * The source can be compiled using the C++11 standard (on Windows with MinGW/gcc 4.7.1, on Linux with clang 3.4+ and g++ 4.7+)
 
