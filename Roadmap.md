@@ -5,19 +5,13 @@
 
 
 
-  ### General
+  ### Overall
 
- * ~~Integrate a full SDL 2 support~~
  * ~~Clang support on Linux.~~
  * ~~C++11 standard support~~
  * Visual C++ support on Windows
  * SDL 2.0.4 integration
-
-
-  ### Overall 
-
- * ~~Create a header file including all important libraries~~
- * ~~Create a configuration system~~
+ * Get the possibility to create a program only using The LunatiX engine abstraction
 
 
   ### LX\_graphics
@@ -30,8 +24,7 @@
  * ~~Make an OpenGL support into the SDL subsystems initialization~~
  * ~~Display a message box~~
  * ~~Sprite rotation~~
- * Manage a pixel (creation, display, ...)
- * SDL\_Surface and SDL\_Texture creation and manipulation?
+ * Draw lines, points, rectangles
 
 
   ### LX\_TrueTypeFont
@@ -79,13 +72,6 @@
  * ~~Open/Close the gamepad~~
  * ~~Integrate the force feedback system~~
  * Get The battery level of a joystick (Required: SDL 2.0.4. See this [commit] (http://hg.libsdl.org/SDL/rev/26b595dea221))
-
-  ### LX_Haptic
-
- * ~~Create a haptic device~~
- * ~~Rumble effect~~
- * ~~Effect handling~~
-
 
 
   ### LX\_SystemInfo
@@ -143,7 +129,7 @@
  * ~~Version 0.5 (Code name : Luigi) : Particle engine + Pseudo random number generator + I/O file library + File buffering~~
  * ~~Version 0.6 (Code name : Link) : Message Box + Version of the engine + Gamepad handling + Force feedback~~
  * Version 0.7 (Code name : Falco) : ~~VSync~~ + ~~screenshot~~ + ~~LX_Physics refactoring~~ + ~~C++11 standard~~
- * Version 0.8 (Code name : Fox) : Text input + Clipboard handling + Multithreading
+ * Version 0.8 (Code name : Fox) : LX_Graphics + Text input + Clipboard handling + Multithreading
  * Version 0.9 (Code name : Samus) : Network module + SDL 2.0.4 support
  
 
