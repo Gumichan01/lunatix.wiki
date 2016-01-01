@@ -10,7 +10,7 @@
  * ~~C++11 standard support~~
  * Visual C++ support on Windows
  * SDL 2.0.4 integration
- * Get the possibility to create a program only using The LunatiX engine abstraction
+ * Get the possibility to create a program with The LunatiX engine abstraction
 
 
   ### LX\_graphics
