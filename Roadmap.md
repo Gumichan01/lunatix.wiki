@@ -9,8 +9,7 @@
  * ~~Clang support on Linux.~~
  * ~~C++11 standard support~~
  * Visual C++ support on Windows
- * SDL 2.0.4 integration
- * Get the possibility to create a program with The LunatiX engine abstraction
+ * Get the possibility to create a program with the LunatiX engine abstraction
 
 
   ### LX\_graphics
@@ -70,7 +69,6 @@
  * ~~According to the kind of gamepad, do some specific operations~~
  * ~~Open/Close the gamepad~~
  * ~~Integrate the force feedback system~~
- * Get The battery level of a joystick (Required: SDL 2.0.4. See this [commit] (http://hg.libsdl.org/SDL/rev/26b595dea221))
 
 
   ### LX\_SystemInfo
@@ -104,6 +102,8 @@
   ### LX\_Version
  
  * ~~Get the version of the engine~~
+ * Get the versions of the SDL libraries.
+ * Pretty printing of the version
 
   ### LX\_Network
   
@@ -113,6 +113,11 @@
  * TCP sockets
  * UDP sockets & UDP packets
  * Work with multiple sockets at the same time (like select() does on POSIX systems)
+
+
+  ### LX_Log
+  
+ * Message log
 
 
   ### LX\_Text
@@ -128,8 +133,8 @@
  * ~~Version 0.5 (Code name : Luigi) : Particle engine + Pseudo random number generator + I/O file library + File buffering~~
  * ~~Version 0.6 (Code name : Link) : Message Box + Version of the engine + Gamepad handling + Force feedback~~
  * ~~Version 0.7 (Code name : Falco) : VSync + screenshot + LX_Physics refactoring + C++11 standard~~
- * Version 0.8 (Code name : Fox) : LX_Graphics + Text input + Clipboard handling + Multithreading
- * Version 0.9 (Code name : Samus) : Network module + SDL 2.0.4 support
+ * Version 0.8 (Code name : Fox) : Version of the SDL libraries + Log + Drawing + Text input + Clipboard handling + Multithreading
+ * Version 0.9 (Code name : Samus) : Network module
  
 
 
