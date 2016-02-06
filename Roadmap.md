@@ -133,8 +133,8 @@
  * ~~Version 0.5 (Code name : Luigi) : Particle engine + Pseudo random number generator + I/O file library + File buffering~~
  * ~~Version 0.6 (Code name : Link) : Message Box + Version of the engine + Gamepad handling + Force feedback~~
  * ~~Version 0.7 (Code name : Falco) : VSync + screenshot + LX_Physics refactoring + C++11 standard~~
- * Version 0.8 (Code name : Fox) : ~~Version of the SDL libraries~~ + ~~Log~~ + Drawing + Text input + Clipboard handling + Multithreading
- * Version 0.9 (Code name : Samus) : Resource module + Network module
+ * Version 0.8 (Code name : Fox) : ~~Version of the SDL libraries~~ + ~~Log~~ + Drawing + Text input + Clipboard handling
+ * Version 0.9 (Code name : Samus) : Resource module + Network module + Multithreading
  
 
 
