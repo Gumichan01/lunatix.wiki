@@ -23,6 +23,7 @@
  * ~~Display a message box~~
  * ~~Sprite rotation~~
  * Draw lines, points, rectangles
+ * Refactor the window creation
 
 
   ### LX\_TrueTypeFont
@@ -63,7 +64,7 @@
  * ~~Make a class that handles a gamepad (game controller or joystick)~~
 
 
-  ### LX_Gamepad
+  ### LX\_Gamepad
 
  * ~~Implement the game controller and the joystick in the same class~~
  * ~~According to the kind of gamepad, do some specific operations~~
@@ -89,7 +90,7 @@
 
  * ~~Xorshift* generator~~
  * ~~Add the standard C pseudorandom generator support~~
- 
+
 
   ### LX\_FileIO
 
@@ -100,14 +101,14 @@
 
 
   ### LX\_Version
- 
+
  * ~~Get the version of the engine~~
  * ~~Get the versions of the SDL libraries.~~
  * ~~Pretty printing of the version~~
 
   ### LX\_Network
-  
- * Basic Initialization and shut down 
+
+ * Basic Initialization and shut down
  * Endianness support (little-endian and big-endian)
  * Name Resolution (Host and IP address)
  * TCP sockets
@@ -116,7 +117,7 @@
 
 
   ### LX_Log
-  
+
  * ~~Message log~~
 
 
@@ -135,6 +136,3 @@
  * ~~Version 0.7 (Code name : Falco) : VSync + screenshot + LX_Physics refactoring + C++11 standard~~
  * Version 0.8 (Code name : Fox) : ~~Version of the SDL libraries~~ + ~~Log~~ + Drawing + Text input + Clipboard handling
  * Version 0.9 (Code name : Samus) : Resource module + Network module + Multithreading
- 
-
-
