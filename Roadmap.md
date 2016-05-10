@@ -23,7 +23,7 @@
  * ~~Display a message box~~
  * ~~Sprite rotation~~
  * Draw lines, points, rectangles
- * Refactor the window creation
+ * ~~Refactor the window creation~~
 
 
   ### LX\_TrueTypeFont
