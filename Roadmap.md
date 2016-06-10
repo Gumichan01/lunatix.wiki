@@ -124,7 +124,7 @@
   ### LX\_Text
 
  * Clipboard handling
- * Text input
+ * Text input (write the text on the screen, select a part of the text,...)
 
 
   ## Notes
