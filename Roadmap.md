@@ -108,7 +108,7 @@
 
   ### LX\_Text
 
- * Clipboard handling
+ * ~~Clipboard handling~~
  * ~~Text input (write the text on the screen,...)~~
 
   ## Notes
