@@ -1,16 +1,13 @@
 # Roadmap #
 
-
   * This is the TODO list of the LunatiX Engine.
-
 
   ### Overall
 
  * ~~Clang support on Linux.~~
  * ~~C++11 standard support~~
  * Visual C++ support on Windows
- * Get the possibility to create a program with the LunatiX engine abstraction
-
+ * Get the possibility to create a program with a full abstraction of the engine
 
   ### LX\_graphics
 
@@ -25,14 +22,12 @@
  * Draw lines, points, rectangles
  * ~~Refactor the window creation~~
 
-
   ### LX\_TrueTypeFont
 
  * ~~Refactor LX\_TrueTypeFont to LX_Font~~
  * ~~LX\_TrueTypeFont become a namaspace~~
  * ~~Create several constructors (with the file font, the color, and the size)~~
  * ~~Load texture directly from the font file~~
-
 
   ### LX\_Mixer
 
@@ -44,7 +39,6 @@
  * ~~Handle channels~~
  * ~~Create a Chunk and a Music class~~
 
-
   ### LX\_Physics
 
  * ~~Create a polygon class~~
@@ -54,7 +48,6 @@
  * ~~Movement of bounding boxes~~
  * ~~Particle engine~~
 
-
   ### LX\_Device
 
  * ~~Information about joysticks and game controllers (name, number of devices)~~
@@ -63,14 +56,12 @@
  * ~~Handle the mouse cursor state (show, hide, get state)~~
  * ~~Make a class that handles a gamepad (game controller or joystick)~~
 
-
   ### LX\_Gamepad
 
  * ~~Implement the game controller and the joystick in the same class~~
  * ~~According to the kind of gamepad, do some specific operations~~
  * ~~Open/Close the gamepad~~
  * ~~Integrate the force feedback system~~
-
 
   ### LX\_SystemInfo
 
@@ -79,18 +70,15 @@
  * ~~Get the RAM value~~
  * ~~Get a list of different displays~~
 
-
   ### LX\_Error
 
  * ~~Create an alias of SDL error handling functions (SDL\_GetError, SDL\_SetError)~~
  * ~~Integrate these functions to existing functions~~
 
-
   ### LX\_Random
 
  * ~~Xorshift* generator~~
  * ~~Add the standard C pseudorandom generator support~~
-
 
   ### LX\_FileIO
 
@@ -98,7 +86,6 @@
  * ~~Store the content in SDL_RWops~~
  * ~~Read and write files~~
  * ~~Create a buffer of a file~~
-
 
   ### LX\_Version
 
@@ -115,17 +102,14 @@
  * UDP sockets & UDP packets
  * Work with multiple sockets at the same time (like select() does on POSIX systems)
 
-
   ### LX_Log
 
  * ~~Message log~~
 
-
   ### LX\_Text
 
  * Clipboard handling
- * Text input (write the text on the screen, select a part of the text,...)
-
+ * ~~Text input (write the text on the screen,...)~~
 
   ## Notes
 
@@ -134,5 +118,5 @@
  * ~~Version 0.5 (Code name : Luigi) : Particle engine + Pseudo random number generator + I/O file library + File buffering~~
  * ~~Version 0.6 (Code name : Link) : Message Box + Version of the engine + Gamepad handling + Force feedback~~
  * ~~Version 0.7 (Code name : Falco) : VSync + screenshot + LX_Physics refactoring + C++11 standard~~
- * Version 0.8 (Code name : Fox) : ~~Version of the SDL libraries~~ + ~~Log~~ + Drawing + Text input + Clipboard handling
+ * Version 0.8 (Code name : Fox) : ~~Version of the SDL libraries~~ + ~~Log~~ + Drawing + ~~Text input~~ + Clipboard handling
  * Version 0.9 (Code name : Samus) : Resource module + Network module + Multithreading
