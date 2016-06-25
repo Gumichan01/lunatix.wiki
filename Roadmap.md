@@ -7,7 +7,7 @@
  * ~~Clang support on Linux.~~
  * ~~C++11 standard support~~
  * Visual C++ support on Windows
- * Get the possibility to create a program with a full abstraction of the engine
+ * Remove the dependency with the Lua library in the configuration hanf=dling
 
   ### LX\_graphics
 
@@ -19,8 +19,19 @@
  * ~~Make an OpenGL support into the SDL subsystems initialization~~
  * ~~Display a message box~~
  * ~~Sprite rotation~~
- * Draw lines, points, rectangles
  * ~~Refactor the window creation~~
+ * Deprecate the old methods of the window creation
+ * Specific class for texture and surface (and adapt the engine to use that)
+    - LX_Texture: it will encapsulate SDL\_Texture
+    - LX_Surface: it will encapsulate SDL\_Surface
+    - Added new function signatures for handling these new classes.
+    - Deprecate the old functions that used SDL\_Texture and SDL\_Surface
+* Add new Rendering functions
+([new 2D accelerated rendering support](https://wiki.libsdl.org/CategoryRender))
+    - Line, point, and rectangle rendering
+    - Device independent size resolution for rendering (logical size)
+    - Blend mode
+    - Handle viewport
 
   ### LX\_TrueTypeFont
 
@@ -47,6 +58,7 @@
  * ~~Collision detection system~~
  * ~~Movement of bounding boxes~~
  * ~~Particle engine~~
+ * Improved the collision detection of polygons
 
   ### LX\_Device
 
@@ -118,5 +130,6 @@
  * ~~Version 0.5 (Code name : Luigi) : Particle engine + Pseudo random number generator + I/O file library + File buffering~~
  * ~~Version 0.6 (Code name : Link) : Message Box + Version of the engine + Gamepad handling + Force feedback~~
  * ~~Version 0.7 (Code name : Falco) : VSync + screenshot + LX_Physics refactoring + C++11 standard~~
- * Version 0.8 (Code name : Fox) : ~~Version of the SDL libraries~~ + ~~Log~~ + Drawing + ~~Text input~~ + Clipboard handling
- * Version 0.9 (Code name : Samus) : Resource module + Network module + Multithreading
+ * Version 0.8 (Code name : Fox) : ~~Version of the SDL libraries~~ + ~~Log~~ + ~~Text input~~ + ~~Clipboard handling~~
+ * Version 0.9 (Code name : Reimu Hakurei) : Remove the Lua dependency + New 2D rendering
+ * Version 0.10 (Code name : Samus) : Multithreading + Network module
