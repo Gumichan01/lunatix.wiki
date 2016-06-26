@@ -7,7 +7,8 @@
  * ~~Clang support on Linux.~~
  * ~~C++11 standard support~~
  * Visual C++ support on Windows
- * Remove the dependency with the Lua library in the configuration hanf=dling
+ * Remove the dependency with the Lua library in the configuration handling
+ * Every strings internally used in the engine must be UTF8string objects (v0.9)
 
   ### LX\_graphics
 
@@ -131,5 +132,6 @@
  * ~~Version 0.6 (Code name : Link) : Message Box + Version of the engine + Gamepad handling + Force feedback~~
  * ~~Version 0.7 (Code name : Falco) : VSync + screenshot + LX_Physics refactoring + C++11 standard~~
  * Version 0.8 (Code name : Fox) : ~~Version of the SDL libraries~~ + ~~Log~~ + ~~Text input~~ + ~~Clipboard handling~~
- * Version 0.9 (Code name : Reimu Hakurei) : Remove the Lua dependency + New 2D rendering
- * Version 0.10 (Code name : Samus) : Multithreading + Network module
+ + ~~UTF-8 support~~ (July)
+ * Version 0.9 (Code name : Reimu Hakurei) : Remove the Lua dependency + UTF-8 native strings + New 2D rendering (Q4 2016)
+ * Version 0.10 (Code name : Samus) : Multithreading + Network module (2017)
