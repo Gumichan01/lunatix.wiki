@@ -58,7 +58,7 @@
 * ~~Optimize the collision detection between the segment and the circle~~
 * ~~Collision detection system~~
 * ~~Movement of bounding boxes~~
-* ~~Particle engine~~
+* Particle engine (refactor it)
 * Improved the collision detection of polygons
 
 ### LX\_Device
@@ -117,7 +117,7 @@
 
 ### LX_Log
 
-* ~~Message log~~
+* Message log (Refactor it)
 
 ### LX\_Text
 
