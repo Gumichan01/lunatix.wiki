@@ -126,12 +126,12 @@
 
 ## Notes
 
-* ~~Version 0.3 : New LX\_Graphics module + Multiple windows + OpenGL loading support + LX\_Device module~~
-* ~~Version 0.4 (Code name : Mario) : Complete collision detection + Hitbox movement + Sprite rotation + Error handling + System Information~~
-* ~~Version 0.5 (Code name : Luigi) : Particle engine + Pseudo random number generator + I/O file library + File buffering~~
-* ~~Version 0.6 (Code name : Link) : Message Box + Version of the engine + Gamepad handling + Force feedback~~
-* ~~Version 0.7 (Code name : Falco) : VSync + screenshot + LX_Physics refactoring + C++11 standard~~
-* Version 0.8 (Code name : Fox) : ~~Version of the SDL libraries~~ + ~~Log~~ + ~~Text input~~ + ~~Clipboard handling~~ +
-~~UTF-8 support~~ + UTF-8 native strings (July)
-* Version 0.9 (Code name : Reimu Hakurei) : Remove the Lua dependency + Updated 2D rendering (Q4 2016)
-* Version 0.10 (Code name : Samus) : Multithreading + Network module (2017)
+* ~~Version 0.3: New LX\_Graphics module + Multiple windows + OpenGL loading support + LX\_Device module~~
+* ~~Version 0.4 (Code name : Mario): Complete collision detection + Hitbox movement + Sprite rotation + Error handling + System Information~~
+* ~~Version 0.5 (Code name : Luigi): Particle engine + Pseudo random number generator + I/O file library + File buffering~~
+* ~~Version 0.6 (Code name : Link): Message Box + Version of the engine + Gamepad handling + Force feedback~~
+* ~~Version 0.7 (Code name : Falco): VSync + screenshot + LX_Physics refactoring + C++11 standard~~
+* ~~Version 0.8 (Code name : Fox): Version of the SDL libraries + Log + Text input + Clipboard handling +
+UTF-8 support~~
+* Version 0.9 (Code name : Reimu Hakurei): Remove the Lua dependency + Updated 2D rendering (Q4 2016)
+* Version 0.10 (Code name : Samus): Multithreading + Network module (2017)
