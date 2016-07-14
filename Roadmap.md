@@ -8,7 +8,7 @@
 * ~~C++11 standard support~~
 * Visual C++ support on Windows
 * Remove the dependency with the Lua library in the configuration handling
-* Every strings internally used in the engine must be UTF8string objects (v0.9)
+* ~~Every strings internally used in the engine must be UTF8string objects (v0.9)~~
 
 ### LX\_graphics
 
@@ -50,6 +50,7 @@
 * ~~Make the effects support (fading, panning, distance, 3D audio, stereo reverse)~~
 * ~~Handle channels~~
 * ~~Create a Chunk and a Music class~~
+* Refactor the volume handling (get overall volume and some volumes that depends on it)
 
 ### LX\_Physics
 
@@ -133,5 +134,5 @@
 * ~~Version 0.7 (Code name : Falco): VSync + screenshot + LX_Physics refactoring + C++11 standard~~
 * ~~Version 0.8 (Code name : Fox): Version of the SDL libraries + Log + Text input + Clipboard handling +
 UTF-8 support~~
-* Version 0.9 (Code name : Reimu Hakurei): Remove the Lua dependency + Updated 2D rendering (Q4 2016)
+* Version 0.9 (Code name : Reimu Hakurei): ~~Remove the Lua dependency~~ + Update 2D rendering (Q4 2016)
 * Version 0.10 (Code name : Samus): Multithreading + Network module (2017)
