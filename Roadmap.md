@@ -21,10 +21,11 @@
 * ~~Display a message box~~
 * ~~Sprite rotation~~
 * ~~Refactor the window creation~~
-* Deprecate the old methods of the window creation
-* Specific class for texture and surface (and adapt the engine to use that)
- - LX_Texture: it will encapsulate SDL\_Texture
- - LX_Surface: it will encapsulate SDL\_Surface
+* ~~Deprecate the old methods of the window creation~~
+* One class for images (texture or surface) (and adapt the engine to use that)
+ - LX\_Image: Class that defines an image
+ - LX\_Texture: Subclass of LX_Image. It will encapsulate SDL\_Texture
+ - LX\_Surface: Subclass of LX_Image. It will encapsulate SDL\_Surface
  - Added new function signatures for handling these new classes.
  - Deprecate the old functions that used SDL\_Texture and SDL\_Surface
 * Add new Rendering functions
@@ -33,6 +34,11 @@
  - Device independent size resolution for rendering (logical size)
  - Blend mode
  - Handle viewport
+
+> Notes about LX_Image
+
+LX\_Image defines a fixed or animated image.
+***TODO***
 
 ### LX\_TrueTypeFont
 
@@ -50,7 +56,8 @@
 * ~~Make the effects support (fading, panning, distance, 3D audio, stereo reverse)~~
 * ~~Handle channels~~
 * ~~Create a Chunk and a Music class~~
-* Refactor the volume handling (get overall volume and some volumes that depends on it)
+* ~~Refactor the volume handling (get overall volume and some volumes that depends on it)~~
+* Handle channel groups
 
 ### LX\_Physics
 
@@ -59,7 +66,7 @@
 * ~~Optimize the collision detection between the segment and the circle~~
 * ~~Collision detection system~~
 * ~~Movement of bounding boxes~~
-* Particle engine (refactor it)
+* ~~Particle engine (refactor it)~~
 * Improved the collision detection of polygons
 
 ### LX\_Device
