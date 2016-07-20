@@ -67,7 +67,7 @@ LX\_Image defines a fixed or animated image.
 * ~~Collision detection system~~
 * ~~Movement of bounding boxes~~
 * ~~Particle engine (refactor it)~~
-* Improved the collision detection of polygons
+* ~~Improved the collision detection of polygons~~
 
 ### LX\_Device
 
