@@ -57,7 +57,7 @@ LX\_Image defines a fixed or animated image.
 * ~~Handle channels~~
 * ~~Create a Chunk and a Music class~~
 * ~~Refactor the volume handling (get overall volume and some volumes that depends on it)~~
-* Handle channel groups
+* ~~Handle channel groups~~
 
 ### LX\_Physics
 
