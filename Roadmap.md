@@ -43,7 +43,7 @@ LX\_Image defines a fixed or animated image.
 **ImageAccess** -> kind of access:
 - LX\_IMG\_STATIC   : Image that does not change frequently
 - LX\_IMG\_STREAMING: Image that changes frequently
-- LX\_IMG\_Target   : Use the image asa render target
+- LX\_IMG\_TARGET   : Use the image as a render target
 
 
     #LX_Image
