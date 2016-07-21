@@ -69,7 +69,7 @@ LX\_Image defines a fixed or animated image.
     #LX_AnimatedImage
     -Field:
 
-    coord          : dynamic array of coordinates (LX_AABB);
+    coord : dynamic array of coordinates (LX_AABB);
 
     -Methods:
 
