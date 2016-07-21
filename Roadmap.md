@@ -22,6 +22,8 @@
 * ~~Sprite rotation~~
 * ~~Refactor the window creation~~
 * ~~Deprecate the old methods of the window creation~~
+* Deprecate the use of SDL_Surface while saving image (window that use the surface)
+* Remove the fullscreen flag
 * One class for images (texture or surface) (and adapt the engine to use that)
  - LX\_Image: Class that defines an image
  - LX\_Texture: Subclass of LX_Image. It will encapsulate SDL\_Texture
