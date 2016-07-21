@@ -56,9 +56,9 @@ LX\_Image defines a fixed or animated image.
     -Methods:
 
     LX_Image(string/utf-8 string filename, LX_Window& w,
-             TextureType ty=LX_IMG_STATIC, Uint32 format=SDL_PIXELFORMAT_RGBA8888);
+             ImageAccess ty=LX_IMG_STATIC, Uint32 format=SDL_PIXELFORMAT_RGBA8888);
     LX_Image(LX_FileBufffer& buffer, LX_Window& w,
-             TextureType ty=LX_IMG_STATIC, Uint32 format=SDL_PIXELFORMAT_RGBA8888);
+             ImageAccess ty=LX_IMG_STATIC, Uint32 format=SDL_PIXELFORMAT_RGBA8888);
 
     // Update a texture if it is used for frequent modification
     void update();
