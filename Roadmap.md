@@ -24,10 +24,9 @@
 * ~~Deprecate the old methods of the window creation~~
 * Deprecate the use of SDL_Surface while saving image (window that use the surface)
 * ~~Remove the fullscreen flag~~
-* One class for images (texture or surface) (and adapt the engine to use that)
+* One class for images (adapt the engine to use that)
  - LX\_Image: Class that defines an image
- - LX\_Texture: Subclass of LX_Image. It will encapsulate SDL\_Texture
- - LX\_Surface: Subclass of LX_Image. It will encapsulate SDL\_Surface
+ - LX\_AnimatedImage: Class that defines an animated image
  - Added new function signatures for handling these new classes.
  - Deprecate the old functions that used SDL\_Texture and SDL\_Surface
 * Add new Rendering functions
@@ -40,7 +39,49 @@
 > Notes about LX_Image
 
 LX\_Image defines a fixed or animated image.
-***TODO***
+
+**ImageAccess** -> kind of access:
+- LX\_IMG\_STATIC   : Image that does not change frequently
+- LX\_IMG\_STREAMING: Image that changes frequently
+- LX\_IMG\_Target   : Use the image asa render target
+
+
+    #LX_Image
+    -Field:
+
+    texture : SDL_Texture pointer;
+    win     : LX_Window reference;
+    access  : kind of access;
+
+    -Methods:
+
+    LX_Image(string/utf-8 string filename, LX_Window& w,
+             TextureType ty=LX_IMG_STATIC, Uint32 format=SDL_PIXELFORMAT_RGBA8888);
+    LX_Image(LX_FileBufffer& buffer, LX_Window& w,
+             TextureType ty=LX_IMG_STATIC, Uint32 format=SDL_PIXELFORMAT_RGBA8888);
+
+    // Update a texture if it is used for frequent modification
+    void update();
+    // Draw the image on a window
+    // (It should the window used at construction or a window given in argument)
+    virtual bool draw(LX_Window * w=nullptr);
+
+    #LX_AnimatedImage
+    -Field:
+
+    coord          : dynamic array of coordinates (LX_AABB);
+
+    -Methods:
+
+    LX_AnimatedImage(string/utf-8 string filename, LX_Window& w,
+                     std::vector<LX_AABB>& coordinates, Uint32 delay);
+    LX_AnimatedImage(LX_FileBufffer& buffer, LX_Window& w,
+                     std::vector<LX_AABB>& coordinates, bool,Uint32 delay);
+
+    // draw() function inherited from LX_Image
+    virtual bool draw(LX_Window * w=nullptr);
+
+
 
 ### LX\_TrueTypeFont
 
