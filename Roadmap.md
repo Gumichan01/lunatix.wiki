@@ -25,7 +25,9 @@
 * Deprecate the use of SDL_Surface while saving image (window that use the surface)
 * ~~Remove the fullscreen flag~~
 * One class for images (adapt the engine to use that)
- - LX\_Image: Class that defines an image
+ - ~~LX\_Image: Class that defines an image~~
+ - LX_Static_Image : Defined a static image
+ - LX_Streaming_Image : Defined an image for streaming rendering
  - LX\_AnimatedImage: Class that defines an animated image
  - Added new function signatures for handling these new classes.
  - Deprecate the old functions that used SDL\_Texture and SDL\_Surface
@@ -36,35 +38,7 @@
  - Blend mode
  - Handle viewport
 
-> Notes about LX_Image
-
-LX\_Image defines a fixed or animated image.
-
-**ImageAccess** -> kind of access:
-- LX\_IMG\_STATIC   : Image that does not change frequently
-- LX\_IMG\_STREAMING: Image that changes frequently
-- LX\_IMG\_TARGET   : Use the image as a render target
-
-
-    #LX_Image
-    -Field:
-
-    texture : SDL_Texture pointer;
-    win     : LX_Window reference;
-    access  : kind of access;
-
-    -Methods:
-
-    LX_Image(string/utf-8 string filename, LX_Window& w,
-             ImageAccess ty=LX_IMG_STATIC, Uint32 format=SDL_PIXELFORMAT_RGBA8888);
-    LX_Image(LX_FileBufffer& buffer, LX_Window& w,
-             ImageAccess ty=LX_IMG_STATIC, Uint32 format=SDL_PIXELFORMAT_RGBA8888);
-
-    // Update a texture if it is used for frequent modification
-    void update();
-    // Draw the image on a window
-    // (It should the window used at construction or a window given in argument)
-    virtual bool draw(LX_Window * w=nullptr);
+> Notes about LX_AnimatedImage
 
     #LX_AnimatedImage
     -Field:
