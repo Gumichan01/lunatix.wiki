@@ -26,10 +26,10 @@
 * ~~Remove the fullscreen flag~~
 * One class for images (adapt the engine to use that)
  - ~~LX\_Image: Class that defines an image~~
- - LX_Static_Image : Defined a static image
- - LX_Streaming_Image : Defined an image for streaming rendering
- - LX\_AnimatedImage: Class that defines an animated image
- - Added new function signatures for handling these new classes.
+ - ~~LX_Sprite : Defined a static image~~
+ - ~~LX_Streaming_Image: Defined an image for streaming rendering~~
+ - LX\_AnimatedSprite: Class that defines an animated image
+ - Add new function signatures for handling these new classes.
  - Deprecate the old functions that used SDL\_Texture and SDL\_Surface
 * Add new Rendering functions
 ([new 2D accelerated rendering support](https://wiki.libsdl.org/CategoryRender))
@@ -40,7 +40,7 @@
 
 > Notes about LX_AnimatedImage
 
-    #LX_AnimatedImage
+    #LX_AnimatedSprite
     -Field:
 
     coord : dynamic array of coordinates (LX_AABB);
@@ -53,7 +53,7 @@
                      std::vector<LX_AABB>& coordinates, bool,Uint32 delay);
 
     // draw() function inherited from LX_Image
-    virtual bool draw(LX_Window * w=nullptr);
+    virtual bool draw();
 
 
 
