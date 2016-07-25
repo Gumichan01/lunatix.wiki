@@ -28,34 +28,15 @@
  - ~~LX\_Image: Class that defines an image~~
  - ~~LX_Sprite : Defined a static image~~
  - ~~LX_Streaming_Image: Defined an image for streaming rendering~~
- - LX\_AnimatedSprite: Class that defines an animated image
+ - ~~LX\_AnimatedSprite: Class that defines an animated image~~
  - Add new function signatures for handling these new classes.
  - Deprecate the old functions that used SDL\_Texture and SDL\_Surface
-* Add new Rendering functions
-([new 2D accelerated rendering support](https://wiki.libsdl.org/CategoryRender))
- - Line, point, and rectangle rendering
- - Device independent size resolution for rendering (logical size)
- - Blend mode
+  * ~~Add new Rendering functions
+→ [new 2D accelerated rendering support](https://wiki.libsdl.org/CategoryRender)~~
+ - ~~Line, point, rectangle and circle rendering~~
+ - ~~Device independent size resolution for rendering (logical size)~~
+ - ~~Blend mode~~
  - Handle viewport
-
-> Notes about LX_AnimatedImage
-
-    #LX_AnimatedSprite
-    -Field:
-
-    coord : dynamic array of coordinates (LX_AABB);
-
-    -Methods:
-
-    LX_AnimatedImage(string/utf-8 string filename, LX_Window& w,
-                     std::vector<LX_AABB>& coordinates, Uint32 delay);
-    LX_AnimatedImage(LX_FileBufffer& buffer, LX_Window& w,
-                     std::vector<LX_AABB>& coordinates, bool,Uint32 delay);
-
-    // draw() function inherited from LX_Image
-    virtual bool draw();
-
-
 
 ### LX\_TrueTypeFont
 
