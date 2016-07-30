@@ -29,14 +29,14 @@
  - ~~LX_Sprite : Defined a static image~~
  - ~~LX_Streaming_Image: Defined an image for streaming rendering~~
  - ~~LX\_AnimatedSprite: Class that defines an animated image~~
+ - Add new function signatures for handling these new classes.
  - Deprecate the old functions that used SDL\_Texture and SDL\_Surface
-* Add new Rendering functions
-([new 2D accelerated rendering support](https://wiki.libsdl.org/CategoryRender))
- - Line, point, and rectangle rendering
- - Device independent size resolution for rendering (logical size)
- - Blend mode
+ - ~~Add new Rendering functions
+→ [new 2D accelerated rendering support](https://wiki.libsdl.org/CategoryRender)~~
+ - ~~Line, point, rectangle and circle rendering~~
+ - ~~Device independent size resolution for rendering (logical size)~~
+ - ~~Blend mode~~
  - Handle viewport
-
 
 ### LX\_TrueTypeFont
 
