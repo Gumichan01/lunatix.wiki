@@ -36,7 +36,7 @@
  - ~~Line, point, rectangle and circle rendering~~
  - ~~Device independent size resolution for rendering (logical size)~~
  - ~~Blend mode~~
- - Handle viewport
+ - ~~Handle viewport~~
 
 ### LX\_TrueTypeFont
 
