@@ -7,7 +7,7 @@
 * ~~Clang support on Linux.~~
 * ~~C++11 standard support~~
 * Visual C++ support on Windows
-* Remove the dependency with the Lua library in the configuration handling
+* ~~Remove the dependency with the Lua library in the configuration handling~~
 * ~~Every strings internally used in the engine must be UTF8string objects (v0.9)~~
 
 ### LX\_graphics
@@ -30,7 +30,7 @@
  - ~~LX_Streaming_Image: Defined an image for streaming rendering~~
  - ~~LX\_AnimatedSprite: Class that defines an animated image~~
  - Add new function signatures for handling these new classes.
- - Deprecate the old functions that used SDL\_Texture and SDL\_Surface
+ - Remove the old functions that used SDL\_Texture and SDL\_Surface
  - ~~Add new Rendering functions
 → [new 2D accelerated rendering support](https://wiki.libsdl.org/CategoryRender)~~
  - ~~Line, point, rectangle and circle rendering~~
@@ -44,6 +44,7 @@
 * ~~LX\_TrueTypeFont become a namaspace~~
 * ~~Create several constructors (with the file font, the color, and the size)~~
 * ~~Load texture directly from the font file~~
+* ~~Refactor the module in order to use LX\_Sprite instead of SDL\_Surface/SDL\_Texture~~
 
 ### LX\_Mixer
 
@@ -118,7 +119,7 @@
 * Endianness support (little-endian and big-endian)
 * Name Resolution (Host and IP address)
 * TCP sockets
-* UDP sockets & UDP packets
+* UDP sockets/packets
 * Work with multiple sockets at the same time (like select() does on POSIX systems)
 
 ### LX_Log
@@ -139,5 +140,5 @@
 * ~~Version 0.7 (Code name : Falco): VSync + screenshot + LX_Physics refactoring + C++11 standard~~
 * ~~Version 0.8 (Code name : Fox): Version of the SDL libraries + Log + Text input + Clipboard handling +
 UTF-8 support~~
-* Version 0.9 (Code name : Reimu Hakurei): ~~Remove the Lua dependency~~ + Update 2D rendering (Q4 2016)
-* Version 0.10 (Code name : Samus): Multithreading + Network module (2017)
+* **Version 1.0** (Code name : Reimu Hakurei): ~~Remove the Lua dependency~~ + ~~New configuration system~~ + ~~LX\_Mixer improvement~~ +
+~~New 2D rendering~~ + Multithreading + Network module (Q4 2016)
