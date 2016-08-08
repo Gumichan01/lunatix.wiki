@@ -113,6 +113,15 @@
 * ~~Get the versions of the SDL libraries.~~
 * ~~Pretty printing of the version~~
 
+### LX_Log
+
+* ~~Message log~~
+
+### LX\_Text
+
+* ~~Clipboard handling~~
+* ~~Text input (write the text on the screen,...)~~
+
 ### LX\_Network
 
 * Basic Initialization and shut down
@@ -122,14 +131,12 @@
 * UDP sockets/packets
 * Work with multiple sockets at the same time (like select() does on POSIX systems)
 
-### LX_Log
+### LX\_Thread
 
-* ~~Message log~~
-
-### LX\_Text
-
-* ~~Clipboard handling~~
-* ~~Text input (write the text on the screen,...)~~
+* Thread creation/synchronization
+* Mutex, Condition variable
+* Semaphore
+* Go Channel, based on [channel-c](https://github.com/Gumichan01/channel-c)
 
 ## Notes
 
