@@ -9,6 +9,7 @@
 * Visual C++ support on Windows
 * ~~Remove the dependency with the Lua library in the configuration handling~~
 * ~~Every strings internally used in the engine must be UTF8string objects (v0.9)~~
+* Refactor the documentation
 
 ### LX\_graphics
 
@@ -22,15 +23,15 @@
 * ~~Sprite rotation~~
 * ~~Refactor the window creation~~
 * ~~Deprecate the old methods of the window creation~~
-* Deprecate the use of SDL_Surface while saving image (window that use the surface)
+* ~~Deprecate the use of SDL_Surface while saving image (window that use the surface)~~
 * ~~Remove the fullscreen flag~~
-* One class for images (adapt the engine to use that)
+* ~~One class for images (adapt the engine to use that)~~
  - ~~LX\_Image: Class that defines an image~~
  - ~~LX_Sprite : Defined a static image~~
  - ~~LX_Streaming_Image: Defined an image for streaming rendering~~
  - ~~LX\_AnimatedSprite: Class that defines an animated image~~
- - Add new function signatures for handling these new classes.
- - Remove the old functions that used SDL\_Texture and SDL\_Surface
+ - ~~Add new function signatures for handling these new classes.~~
+ - ~~Remove the old functions that used SDL\_Texture and SDL\_Surface~~
  - ~~Add new Rendering functions
 → [new 2D accelerated rendering support](https://wiki.libsdl.org/CategoryRender)~~
  - ~~Line, point, rectangle and circle rendering~~
@@ -75,6 +76,7 @@
 * ~~Get a string format of the gamepad information~~
 * ~~Handle the mouse cursor state (show, hide, get state)~~
 * ~~Make a class that handles a gamepad (game controller or joystick)~~
+* Mouse haptic feedback
 
 ### LX\_Gamepad
 
