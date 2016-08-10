@@ -58,6 +58,7 @@
 * ~~Create a Chunk and a Music class~~
 * ~~Refactor the volume handling (get overall volume and some volumes that depends on it)~~
 * ~~Handle channel groups~~
+* Get metadata of any type of music file (MP3, FLAC, OGG)
 
 ### LX\_Physics
 
