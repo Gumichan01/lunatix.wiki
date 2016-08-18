@@ -136,9 +136,8 @@
 
 ### LX\_Thread
 
-* Thread creation/synchronization
-* Mutex, Condition variable
-* Semaphore
+* ~~Thread creation/synchronization (based on TinyThread++)~~
+* ~~Mutex, Condition variable~~
 * Go Channel, based on [channel-c](https://github.com/Gumichan01/channel-c)
 
 ## Notes
@@ -151,4 +150,4 @@
 * ~~Version 0.8 (Code name : Fox): Version of the SDL libraries + Log + Text input + Clipboard handling +
 UTF-8 support~~
 * **Version 1.0** (Code name : Reimu Hakurei): ~~Remove the Lua dependency~~ + ~~New configuration system~~ + ~~LX\_Mixer improvement~~ +
-~~New 2D rendering~~ + Multithreading + Network module (Q4 2016)
+~~New 2D rendering~~ + Multithreading + Network module
