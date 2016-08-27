@@ -58,7 +58,6 @@
 * ~~Create a Chunk and a Music class~~
 * ~~Refactor the volume handling (get overall volume and some volumes that depends on it)~~
 * ~~Handle channel groups~~
-* Get metadata of any type of music file (MP3, FLAC, OGG)
 
 ### LX\_Physics
 
@@ -77,7 +76,8 @@
 * ~~Get a string format of the gamepad information~~
 * ~~Handle the mouse cursor state (show, hide, get state)~~
 * ~~Make a class that handles a gamepad (game controller or joystick)~~
-* Mouse haptic feedback
+* ~~Mouse haptic feedback~~
+* Move LX\_Mouse into LX\_Mouse.hpp
 
 ### LX\_Gamepad
 
@@ -138,7 +138,7 @@
 
 * ~~Thread creation/synchronization (based on TinyThread++)~~
 * ~~Mutex, Condition variable~~
-* Go Channel, based on [channel-c](https://github.com/Gumichan01/channel-c)
+* ~~Go Channel, based on [channel-c](https://github.com/Gumichan01/channel-c)~~
 
 ## Notes
 
@@ -151,4 +151,4 @@
 UTF-8 support~~
 * **Version 1.0** (Code name : Reimu Hakurei): ~~Remove the Lua dependency~~ +
 ~~New configuration system~~ + ~~LX\_Mixer improvement~~ + ~~New 2D rendering~~ +
-Multithreading + Network module
+~~Multithreading~~
