@@ -38,6 +38,7 @@
  - ~~Device independent size resolution for rendering (logical size)~~
  - ~~Blend mode~~
  - ~~Handle viewport~~
+ - LX\_Image: setColor(), constructor with color
 
 ### LX\_TrueTypeFont
 
@@ -58,6 +59,7 @@
 * ~~Create a Chunk and a Music class~~
 * ~~Refactor the volume handling (get overall volume and some volumes that depends on it)~~
 * ~~Handle channel groups~~
+* Constructor of LX_Music(with std::string instead of std::string&)
 
 ### LX\_Physics
 
@@ -125,7 +127,7 @@
 * ~~Clipboard handling~~
 * ~~Text input (write the text on the screen,...)~~
 
-### LX\_Network
+### LX\_Network (in an external plugin)
 
 * Basic Initialization and shut down
 * Endianness support (little-endian and big-endian)
@@ -151,4 +153,4 @@
 UTF-8 support~~
 * **Version 1.0** (Code name : Reimu Hakurei): ~~Remove the Lua dependency~~ +
 ~~New configuration system~~ + ~~LX\_Mixer improvement~~ + ~~New 2D rendering~~ +
-~~Multithreading~~
+~~Multithreading~~ + fixes
