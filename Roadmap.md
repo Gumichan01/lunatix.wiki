@@ -38,7 +38,7 @@
  - ~~Device independent size resolution for rendering (logical size)~~
  - ~~Blend mode~~
  - ~~Handle viewport~~
- - LX\_Image: setColor(), constructor with color
+ - ~~LX\_Image: setColor(), constructor with color~~
 
 ### LX\_TrueTypeFont
 
