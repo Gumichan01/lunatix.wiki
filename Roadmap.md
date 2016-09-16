@@ -59,7 +59,6 @@
 * ~~Create a Chunk and a Music class~~
 * ~~Refactor the volume handling (get overall volume and some volumes that depends on it)~~
 * ~~Handle channel groups~~
-* Constructor of LX_Music(with std::string instead of std::string&)
 
 ### LX\_Physics
 
