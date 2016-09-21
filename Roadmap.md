@@ -78,7 +78,6 @@
 * ~~Handle the mouse cursor state (show, hide, get state)~~
 * ~~Make a class that handles a gamepad (game controller or joystick)~~
 * ~~Mouse haptic feedback~~
-* Move LX\_Mouse into LX\_Mouse.hpp
 
 ### LX\_Gamepad
 
