@@ -140,6 +140,19 @@
 * ~~Mutex, Condition variable~~
 * ~~Go Channel, based on [channel-c](https://github.com/Gumichan01/channel-c)~~
 
+### LX\_FileSystem
+
+- Get the current working directory
+- Get the reference directory (to save options)
+- Portable basename() and dirname()
+- Information about directories and files
+- Temporary files
+
+### LX\_Event
+
+- LX\_Event will be a wrapper of SDL\_Event
+- Event registering
+
 ## Notes
 
 * ~~Version 0.3: New LX\_Graphics module + Multiple windows + OpenGL loading support + LX\_Device module~~
@@ -151,4 +164,4 @@
 UTF-8 support~~
 * **Version 1.0** (Code name : Reimu Hakurei): ~~Remove the Lua dependency~~ +
 ~~New configuration system~~ + ~~LX\_Mixer improvement~~ + ~~New 2D rendering~~ +
-~~Multithreading~~ + fixes
+~~Multithreading~~ + File System + Events
