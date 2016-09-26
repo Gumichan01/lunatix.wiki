@@ -146,11 +146,11 @@
 - ~~Get the reference directory (to save options)~~
 - Portable basename() and dirname()
 - Information about directories and files
-- Temporary files
+- ~~Temporary files~~
 
 ### LX\_Event
 
-- LX\_Event will be a wrapper of SDL\_Event
+- LX\_Event will be an alias of SDL\_Event
 - Event registering
 
 ## Notes
