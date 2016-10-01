@@ -144,14 +144,14 @@
 
 - ~~Get the current working directory~~
 - ~~Get the reference directory (to save options)~~
-- Portable basename() and dirname()
+- ~~Portable basename() and dirname()~~
 - Information about directories and files
 - ~~Temporary files~~
 
-### LX\_Event
+### LX\_Event?
 
-- LX\_Event will be an alias of SDL\_Event
-- Event registering
+- LX\_Event will be an alias of SDL\_Event?
+- Event registering?
 
 ## Notes
 
