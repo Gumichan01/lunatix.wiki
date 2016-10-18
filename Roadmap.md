@@ -69,6 +69,7 @@
 * ~~Movement of bounding boxes~~
 * ~~Particle engine (refactor it)~~
 * ~~Improved the collision detection of polygons~~
+* LX_Polygon: refactoring (calculateCentroid)
 
 ### LX\_Device
 
@@ -150,8 +151,10 @@
 
 ### LX\_Event?
 
-- LX\_Event will be an alias of SDL\_Event?
-- Event registering?
+* LX\_Event will be an alias of SDL\_Event?
+* LX_KeyboardInput
+* LX_MouseInput
+* Event registering?
 
 ## Notes
 
