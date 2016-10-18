@@ -6,10 +6,10 @@
 
 * ~~Clang support on Linux.~~
 * ~~C++11 standard support~~
-* Visual C++ support on Windows
+* **Visual C++ support on Windows**
 * ~~Remove the dependency with the Lua library in the configuration handling~~
-* ~~Every strings internally used in the engine must be UTF8string objects (v0.9)~~
-* Refactor the documentation
+* ~~Some strings internally used in the engine must be UTF8string objects~~
+* **Refactor the documentation**
 
 ### LX\_graphics
 
@@ -62,14 +62,13 @@
 
 ### LX\_Physics
 
-* ~~Create a polygon class~~
-* ~~Create a vector library (LX_Vector2D)~~
 * ~~Optimize the collision detection between the segment and the circle~~
 * ~~Collision detection system~~
 * ~~Movement of bounding boxes~~
 * ~~Particle engine (refactor it)~~
 * ~~Improved the collision detection of polygons~~
-* LX_Polygon: refactoring (calculateCentroid)
+* **LX_Polygon: refactoring (calculateCentroid)**
+* **Iterator on the Polygon**
 
 ### LX\_Device
 
@@ -146,15 +145,15 @@
 - ~~Get the current working directory~~
 - ~~Get the reference directory (to save options)~~
 - ~~Portable basename() and dirname()~~
-- Information about directories and files
+- **Information about directories and files**
 - ~~Temporary files~~
 
-### LX\_Event?
+### LX\_Event
 
-* LX\_Event will be an alias of SDL\_Event?
-* LX_KeyboardInput
-* LX_MouseInput
-* Event registering?
+* LX\_Event will be an alias of SDL\_Event
+* **LX_KeyboardInput**
+* **LX_MouseInput**
+* ***Event registering***
 
 ## Notes
 
@@ -167,4 +166,4 @@
 UTF-8 support~~
 * **Version 1.0** (Code name : Reimu Hakurei): ~~Remove the Lua dependency~~ +
 ~~New configuration system~~ + ~~LX\_Mixer improvement~~ + ~~New 2D rendering~~ +
-~~Multithreading~~ + File System + Events
+~~Multithreading~~ + File System + Events + debugging + tests
