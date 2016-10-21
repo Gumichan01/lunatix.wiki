@@ -67,8 +67,7 @@
 * ~~Movement of bounding boxes~~
 * ~~Particle engine (refactor it)~~
 * ~~Improved the collision detection of polygons~~
-* **LX_Polygon: refactoring (calculateCentroid)**
-* **Iterator on the Polygon**
+* ~~LX_Polygon: refactoring (calculateCentroid)~~
 
 ### LX\_Device
 
@@ -91,7 +90,7 @@
 * ~~Get the system where your program is running~~
 * ~~Get number of CPU cores (logical cores)~~
 * ~~Get the RAM value~~
-* ~~Get a list of different displays~~
+* ~~Get a list of different displays~
 
 ### LX\_Error
 
