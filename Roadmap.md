@@ -149,10 +149,11 @@
 
 ### LX\_Event ###
 
-*   LX\_Event will be an alias of SDL\_Event
+*   ~~LX\_Event will be an alias of SDL\_Event~~
 *   **LX_KeyboardInput**
 *   **LX_MouseInput**
-*   ***Event registering***
+*   ~~User events~~
+*   Documentation
 
 ## Notes ##
 
