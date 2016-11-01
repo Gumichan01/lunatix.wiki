@@ -137,7 +137,7 @@
 
 *   ~~Thread creation/synchronization (based on TinyThread++)~~
 *   ~~Mutex, Condition variable~~
-*   ~~Go Channel, based on [channel-c](https://github.com/Gumichan01/channel-c)~~
+*   Go-like Channel, based on [channel-c](https://github.com/Gumichan01/channel-c)
 
 ### LX\_FileSystem ###
 
@@ -149,10 +149,9 @@
 
 ### LX\_Event ###
 
-*   LX\_Event will be an alias of SDL\_Event
-*   **LX_KeyboardInput**
-*   **LX_MouseInput**
-*   ***Event registering***
+*   ~~Event handling~~
+*   ~~Keyboard/Mouse/Gamepad/Window input~~
+*   ~~Event registering~~
 
 ## Notes ##
 
@@ -165,4 +164,4 @@
 UTF-8 support~~
 *   **Version 1.0** (Code name : Reimu Hakurei): ~~Remove the Lua dependency~~ +
 ~~New configuration system~~ + ~~LX\_Mixer improvement~~ + ~~New 2D rendering~~ +
-~~Multithreading~~ + File System + Events + debugging + tests
+~~Multithreading~~ + File System + ~~Events~~ + debugging + tests
