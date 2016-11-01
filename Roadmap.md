@@ -152,6 +152,7 @@
 *   ~~Keyboard/Mouse/Gamepad/Window input~~
 *   ~~Event registering~~
 
+
 ## Notes ##
 
 *   ~~Version 0.3: New LX\_Graphics module + Multiple windows + OpenGL loading support + LX\_Device module~~

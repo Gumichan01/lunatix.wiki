@@ -1,1 +1,1 @@
-Welcome to the lunatix-engine wiki!
+Welcome to the LunatiX library wiki!
