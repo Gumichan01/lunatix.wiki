@@ -144,7 +144,6 @@
 -   ~~Get the current working directory~~
 -   ~~Get the reference directory (to save options)~~
 -   ~~Portable basename() and dirname()~~
--   **Information about directories and files**
 -   ~~Temporary files~~
 
 ### LX\_Event ###
