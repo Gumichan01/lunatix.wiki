@@ -1,6 +1,6 @@
 # Roadmap #
 
-*   This is the TODO list of the LunatiX Engine.
+*   This is the TODO list of LunatiX.
 
 ### Overall ###
 
@@ -8,13 +8,13 @@
 *   ~~C++11 standard support~~
 *   **Visual C++ support on Windows**
 *   ~~Remove the dependency with the Lua library in the configuration handling~~
-*   ~~Some strings internally used in the engine must be UTF8string objects~~
+*   ~~Some strings internally used in the library must be UTF8string objects~~
 *   **Refactor the documentation**
 
 ### LX\_graphics ###
 
 *   ~~Integrate the hardware accelerated API~~
-*   ~~Integrate the texture features into the engine (conversion surface → texture, texture creation from file)~~
+*   ~~Integrate the texture features into the library (conversion surface → texture, texture creation from file)~~
 *   ~~Implement the windowed/fullscreen resolution~~
 *   ~~Rebuild the module~~
 *   ~~Handle several windows~~
@@ -25,7 +25,7 @@
 *   ~~Deprecate the old methods of the window creation~~
 *   ~~Deprecate the use of SDL_Surface while saving image (window that use the surface)~~
 *   ~~Remove the fullscreen flag~~
-*   ~~One class for images (adapt the engine to use that)~~
+*   ~~One class for images (adapt the library to use that)~~
  -  ~~LX\_Image: Class that defines an image~~
  -  ~~LX_Sprite: Defined a static image~~
  -  ~~LX_Streaming_Image: Defined an image for streaming rendering~~
@@ -65,7 +65,7 @@
 *   ~~Optimize the collision detection between the segment and the circle~~
 *   ~~Collision detection system~~
 *   ~~Movement of bounding boxes~~
-*   ~~Particle engine (refactor it)~~
+*   ~~Particle engine~~
 *   ~~Improved the collision detection of polygons~~
 *   ~~LX_Polygon: refactoring (calculateCentroid)~~
 
@@ -111,7 +111,7 @@
 
 ### LX\_Version ###
 
-*   ~~Get the version of the engine~~
+*   ~~Get the version of the library~~
 *   ~~Get the versions of the SDL libraries.~~
 *   ~~Pretty printing of the version~~
 
@@ -158,10 +158,10 @@
 *   ~~Version 0.3: New LX\_Graphics module + Multiple windows + OpenGL loading support + LX\_Device module~~
 *   ~~Version 0.4 (Code name : Mario): Complete collision detection + Hitbox movement + Sprite rotation + Error handling + System Information~~
 *   ~~Version 0.5 (Code name : Luigi): Particle engine + Pseudo random number generator + I/O file library + File buffering~~
-*   ~~Version 0.6 (Code name : Link): Message Box + Version of the engine + Gamepad handling + Force feedback~~
+*   ~~Version 0.6 (Code name : Link): Message Box + Version of the library + Gamepad handling + Force feedback~~
 *   ~~Version 0.7 (Code name : Falco): VSync + screenshot + LX_Physics refactoring + C++11 standard~~
 *   ~~Version 0.8 (Code name : Fox): Version of the SDL libraries + Log + Text input + Clipboard handling +
 UTF-8 support~~
 *   **Version 1.0** (Code name : Reimu Hakurei): ~~Remove the Lua dependency~~ +
 ~~New configuration system~~ + ~~LX\_Mixer improvement~~ + ~~New 2D rendering~~ +
-~~Multithreading~~ + File System + ~~Events~~ + debugging + tests
+~~Multithreading~~ + ~~File System~~ + ~~Events~~ + debugging + tests
