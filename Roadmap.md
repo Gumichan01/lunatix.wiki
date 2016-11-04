@@ -137,7 +137,7 @@
 
 *   ~~Thread creation/synchronization (based on TinyThread++)~~
 *   ~~Mutex, Condition variable~~
-*   Go-like Channel, based on [channel-c](https://github.com/Gumichan01/channel-c)
+*   ~~Go-like Channel, based on [channel-c](https://github.com/Gumichan01/channel-c)~~
 
 ### LX\_FileSystem ###
 
