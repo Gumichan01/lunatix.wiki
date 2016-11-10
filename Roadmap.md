@@ -156,12 +156,14 @@
 ## Notes ##
 
 *   ~~Version 0.3: New LX\_Graphics module + Multiple windows + OpenGL loading support + LX\_Device module~~
-*   ~~Version 0.4 (Code name : Mario): Complete collision detection + Hitbox movement + Sprite rotation + Error handling + System Information~~
-*   ~~Version 0.5 (Code name : Luigi): Particle engine + Pseudo random number generator + I/O file library + File buffering~~
-*   ~~Version 0.6 (Code name : Link): Message Box + Version of the library + Gamepad handling + Force feedback~~
-*   ~~Version 0.7 (Code name : Falco): VSync + screenshot + LX_Physics refactoring + C++11 standard~~
-*   ~~Version 0.8 (Code name : Fox): Version of the SDL libraries + Log + Text input + Clipboard handling +
+*   ~~Version 0.4 (Code name: Mario): Complete collision detection + Hitbox movement + Sprite rotation + Error handling + System Information~~
+*   ~~Version 0.5 (Code name: Luigi): Particle engine + Pseudo random number generator + I/O file library + File buffering~~
+*   ~~Version 0.6 (Code name: Link): Message Box + Version of the library + Gamepad handling + Force feedback~~
+*   ~~Version 0.7 (Code name: Falco): VSync + screenshot + LX_Physics refactoring + C++11 standard~~
+*   ~~Version 0.8 (Code name: Fox): Version of the SDL libraries + Log + Text input + Clipboard handling +
 UTF-8 support~~
-*   **Version 1.0** (Code name : Reimu Hakurei): ~~Remove the Lua dependency~~ +
-~~New configuration system~~ + ~~LX\_Mixer improvement~~ + ~~New 2D rendering~~ +
-~~Multithreading~~ + ~~File System~~ + ~~Events~~ + debugging + tests
+*   ~~Version 0.9 (Code name:): new 2D rendering + LX\_Mixer improvement + new Configuration system
+Multithreading + File system + Event handler~~
+*   Version 0.10: Visual C++ support +  Music tag + LX\_Image refactoring +  debugging + tests
+
+→   **Version 1.0** (Code name : Reimu Hakurei)
