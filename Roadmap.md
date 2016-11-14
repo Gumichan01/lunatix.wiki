@@ -11,7 +11,7 @@
 *   ~~Some strings internally used in the library must be UTF8string objects~~
 *   **Refactor the documentation**
 
-### LX\_graphics ###
+### LX\_Graphics ###
 
 *   ~~Integrate the hardware accelerated API~~
 *   ~~Integrate the texture features into the library (conversion surface → texture, texture creation from file)~~
@@ -47,6 +47,7 @@
 *   ~~Create several constructors (with the file font, the color, and the size)~~
 *   ~~Load texture directly from the font file~~
 *   ~~Refactor the module in order to use LX\_Sprite instead of SDL\_Surface/SDL\_Texture~~
+*    ~~Refactoring of LX\_Font~~
 
 ### LX\_Mixer ###
 
@@ -59,6 +60,7 @@
 *   ~~Create a Chunk and a Music class~~
 *   ~~Refactor the volume handling (get overall volume and some volumes that depends on it)~~
 *   ~~Handle channel groups~~
+*   ~~Music Metadata~~
 
 ### LX\_Physics ###
 
@@ -123,6 +125,7 @@
 
 *   ~~Clipboard handling~~
 *   ~~Text input (write the text on the screen,...)~~
+*   ~~Text composition (i18n)~~
 
 ### LX\_Network (in an external plugin) ###
 
@@ -161,7 +164,6 @@
 *   ~~Version 0.7: VSync + screenshot + LX_Physics refactoring + C++11 standard~~
 *   ~~Version 0.8: Version of the SDL libraries + Log + Text input + Clipboard handling + UTF-8 support~~
 *   ~~Version 0.9: Remove the Lua dependency + New configuration system +
-LX\_Mixer improvement + new 2D rendering + Multithreading + File system + Full OpenGl support
-*   Version 0.10: Music tag + 2D rendering refactoring + ~~Event handling~~ + Visual C++ support
+LX\_Mixer improvement + new 2D rendering + Multithreading + File system + Full OpenGl support~~
+*   Version 0.10: ~~Music tag~~ + 2D rendering refactoring + ~~Event handling~~ + Text edition (i18n) + Visual C++ support
 *   Version 0.11: Network
-*   **Version 1.0**: everything + debugging + tests
