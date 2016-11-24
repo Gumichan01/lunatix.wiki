@@ -127,7 +127,7 @@
 *   ~~Text input (write the text on the screen,...)~~
 *   ~~Text composition (i18n)~~
 
-### LX\_Network (in an external plugin) ###
+### LX\_Network ###
 
 *   Basic Initialization and shut down
 *   Endianness support (little-endian and big-endian)
@@ -165,5 +165,5 @@
 *   ~~Version 0.8: Version of the SDL libraries + Log + Text input + Clipboard handling + UTF-8 support~~
 *   ~~Version 0.9: Remove the Lua dependency + New configuration system +
 LX\_Mixer improvement + new 2D rendering + Multithreading + File system + Full OpenGl support~~
-*   Version 0.10: ~~Music tag~~ + 2D rendering refactoring + ~~Event handling~~ + Text edition (i18n) + Visual C++ support
+*   Version 0.10: ~~Music tag~~ + ~~2D rendering refactoring~~ + ~~Event handling~~ + ~~Text edition (i18n)~~ + Visual C++ support
 *   Version 0.11: Network
