@@ -7,9 +7,10 @@
 *   ~~Clang support on Linux.~~
 *   ~~C++11 standard support~~
 *   **Visual C++ support on Windows**
+*   **Mac OS X support**
 *   ~~Remove the dependency with the Lua library in the configuration handling~~
 *   ~~Some strings internally used in the library must be UTF8string objects~~
-*   **Refactor the documentation**
+*   Remove some deprecated flags and function → 0.10.1
 
 ### LX\_Graphics ###
 
@@ -38,13 +39,14 @@
  - ~~Device independent size resolution for rendering (logical size)~~
  - ~~Blend mode~~
  - ~~Handle viewport~~
- - ~~LX\_Image: setColor(), constructor with color~~
+ - ~~LX\_Image: setColour(), constructor with colour~~
+ - LX_Sprite: construct a sprite from a spritesheet → 0.10.1
 
 ### LX\_TrueTypeFont ###
 
 *   ~~Refactor LX\_TrueTypeFont to LX_Font~~
 *   ~~LX\_TrueTypeFont become a namaspace~~
-*   ~~Create several constructors (with the file font, the color, and the size)~~
+*   ~~Create several constructors (with the file font, the colour, and the size)~~
 *   ~~Load texture directly from the font file~~
 *   ~~Refactor the module in order to use LX\_Sprite instead of SDL\_Surface/SDL\_Texture~~
 *    ~~Refactoring of LX\_Font~~
@@ -61,6 +63,7 @@
 *   ~~Refactor the volume handling (get overall volume and some volumes that depends on it)~~
 *   ~~Handle channel groups~~
 *   ~~Music Metadata~~
+*   Rebuild the music and the chunk and remove the exceptions classes (not adapted for RAII) → 0.10.1
 
 ### LX\_Physics ###
 
