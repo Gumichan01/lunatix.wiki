@@ -6,7 +6,6 @@
 
 *   ~~Clang support on Linux.~~
 *   ~~C++11 standard support~~
-*   **Visual C++ support on Windows**
 *   **Mac OS X support**
 *   ~~Remove the dependency with the Lua library in the configuration handling~~
 *   ~~Some strings internally used in the library must be UTF8string objects~~
@@ -168,5 +167,5 @@
 *   ~~Version 0.8: Version of the SDL libraries + Log + Text input + Clipboard handling + UTF-8 support~~
 *   ~~Version 0.9: Remove the Lua dependency + New configuration system +
 LX\_Mixer improvement + new 2D rendering + Multithreading + File system + Full OpenGl support~~
-*   Version 0.10: ~~Music tag~~ + ~~2D rendering refactoring~~ + ~~Event handling~~ + ~~Text edition (i18n)~~ + Visual C++ support
+*   Version 0.10: ~~Music tag~~ + ~~2D rendering refactoring~~ + ~~Event handling~~ + ~~Text edition (i18n)~~
 *   Version 0.11: Network
