@@ -39,7 +39,7 @@
  - ~~Blend mode~~
  - ~~Handle viewport~~
  - ~~LX\_Image: setColour(), constructor with colour~~
- - LX_Sprite: construct a sprite from a spritesheet → 0.10.1
+ - ~~LX_Sprite: construct a sprite from a spritesheet → 0.10.0~~
 
 ### LX\_TrueTypeFont ###
 
