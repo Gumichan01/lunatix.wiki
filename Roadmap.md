@@ -48,7 +48,8 @@
 *   ~~Create several constructors (with the file font, the colour, and the size)~~
 *   ~~Load texture directly from the font file~~
 *   ~~Refactor the module in order to use LX\_Sprite instead of SDL\_Surface/SDL\_Texture~~
-*    ~~Refactoring of LX\_Font~~
+*   ~~Refactoring of LX\_Font~~
+*   Get information from a font (file name, colour) → 0.10.1
 
 ### LX\_Mixer ###
 
