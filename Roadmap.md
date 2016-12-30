@@ -42,10 +42,10 @@
  - ~~LX_Sprite: construct a sprite from a spritesheet → 0.10.0~~
 *   LX_TextTexture: Update a text texture if and only if it is necessary: size != default size;
 new text !=  old text;
-*   Implementent
- -  LX_TextTexture::setText(const std::string&): default size
- -  LX_TextTexture::setText(const UTF8string&): default size
- -  LX_ShadedTextTexture::setText(const UTF8string&, LX_Colour): default size
+*   Implement:
+ -  ~~LX_TextTexture::setText(const std::string&): default size~~
+ -  ~~LX_TextTexture::setText(const UTF8string&): default size~~
+ -  ~~LX_ShadedTextTexture::setText(const UTF8string&, LX_Colour): default size~~
 
 ### LX\_TrueTypeFont ###
 
