@@ -65,7 +65,7 @@
 *   ~~Refactor the volume handling (get overall volume and some volumes that depends on it)~~
 *   ~~Handle channel groups~~
 *   ~~Music Metadata~~
-*   Rebuild the music and the chunk and remove the exceptions classes (not adapted for RAII) → 0.10.1
+*   ~~Rebuild the music and the chunk and remove the exceptions classes (not adapted for RAII) → 0.10.1~~
 
 ### LX\_Physics ###
 
