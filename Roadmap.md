@@ -41,6 +41,8 @@
  - ~~LX\_Image: setColour(), constructor with colour~~
  - ~~LX_Sprite: construct a sprite from a spritesheet → 0.10.0~~
 *   ~~LX_TextTexture: Update a text texture if and only if it is necessary (text/size/colour)~~
+*   LX_TextTexture: build an instance with a text and a font but without give the size of the text.
+In this specific case, the size is provided by the font → 0.10.1
 
 ### LX\_TrueTypeFont ###
 
