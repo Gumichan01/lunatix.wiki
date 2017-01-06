@@ -9,7 +9,7 @@
 *   **Mac OS X support**
 *   ~~Remove the dependency with the Lua library in the configuration handling~~
 *   ~~Some strings internally used in the library must be UTF8string objects~~
-*   Remove some deprecated flags and function → 0.10.1
+*   ~~Remove some deprecated flags and function~~
 
 ### LX\_Graphics ###
 
@@ -41,8 +41,8 @@
  - ~~LX\_Image: setColour(), constructor with colour~~
  - ~~LX_Sprite: construct a sprite from a spritesheet → 0.10.0~~
 *   ~~LX_TextTexture: Update a text texture if and only if it is necessary (text/size/colour)~~
-*   LX_TextTexture: build an instance with a text and a font but without give the size of the text.
-In this specific case, the size is provided by the font → 0.10.1
+*   ~~LX_TextTexture: build an instance with a text and a font but without give the size of the text.
+In this specific case, the size is provided by the font~~
 
 ### LX\_TrueTypeFont ###
 
@@ -52,7 +52,7 @@ In this specific case, the size is provided by the font → 0.10.1
 *   ~~Load texture directly from the font file~~
 *   ~~Refactor the module in order to use LX\_Sprite instead of SDL\_Surface/SDL\_Texture~~
 *   ~~Refactoring of LX\_Font~~
-*   Get information from a font (file name, colour) → 0.10.1
+*   Get information from a font (file name, colour) → 1.0
 
 
 ### LX\_Mixer ###
@@ -67,7 +67,7 @@ In this specific case, the size is provided by the font → 0.10.1
 *   ~~Refactor the volume handling (get overall volume and some volumes that depends on it)~~
 *   ~~Handle channel groups~~
 *   ~~Music Metadata~~
-*   ~~Rebuild the music and the chunk and remove the exceptions classes (not adapted for RAII) → 0.10.1~~
+*   ~~Rebuild the music and the chunk and remove the exceptions classes (not adapted for RAII)~~
 
 ### LX\_Physics ###
 
@@ -134,7 +134,7 @@ In this specific case, the size is provided by the font → 0.10.1
 *   ~~Text input (write the text on the screen,...)~~
 *   ~~Text composition (i18n)~~
 
-### LX\_Network ###
+### LX\_Network (as a plugin? based on SDL\_Net or to build from scratch?) ###
 
 *   Basic Initialization and shut down
 *   Endianness support (little-endian and big-endian)
@@ -173,4 +173,4 @@ In this specific case, the size is provided by the font → 0.10.1
 *   ~~Version 0.9: Remove the Lua dependency + New configuration system +
 LX\_Mixer improvement + new 2D rendering + Multithreading + File system + Full OpenGl support~~
 *   ~~Version 0.10: Music tag + 2D rendering refactoring + Event handling + Text edition (i18n)~~
-*   Version 0.11: Network
+*   Version 1.0: debug + last tasks
