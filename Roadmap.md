@@ -52,7 +52,7 @@ In this specific case, the size is provided by the font~~
 *   ~~Load texture directly from the font file~~
 *   ~~Refactor the module in order to use LX\_Sprite instead of SDL\_Surface/SDL\_Texture~~
 *   ~~Refactoring of LX\_Font~~
-*   Get information from a font (file name, colour) → 1.0
+*   ~~Get information from a font (file name, colour)~~
 
 
 ### LX\_Mixer ###
