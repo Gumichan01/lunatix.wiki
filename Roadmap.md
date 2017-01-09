@@ -43,6 +43,7 @@
 *   ~~LX_TextTexture: Update a text texture if and only if it is necessary (text/size/colour)~~
 *   ~~LX_TextTexture: build an instance with a text and a font but without give the size of the text.
 In this specific case, the size is provided by the font~~
+*   LX\_ShadedTextTexture: Const LX\_Colour in argument → 1.0 
 
 ### LX\_TrueTypeFont ###
 
