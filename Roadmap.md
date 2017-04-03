@@ -174,5 +174,5 @@ In this specific case, the size is provided by the font~~
 *   ~~Version 0.9: Remove the Lua dependency + New configuration system +
 LX\_Mixer improvement + new 2D rendering + Multithreading + File system + Full OpenGl support~~
 *   ~~Version 0.10: Music tag + 2D rendering refactoring + Event handling + Text edition (i18n)~~
-*   Version 0.11: Remove some exceptions and flags + texture enhancements + new physics object
+*   Version 0.11: ~~Remove some exceptions and flags~~ + ~~texture enhancement~~ + ~~new physics object~~
 *	Version 0.12: Full OpenGL integration? + Network?
