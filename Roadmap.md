@@ -78,6 +78,8 @@ In this specific case, the size is provided by the font~~
 *   ~~Particle engine~~
 *   ~~Improved the collision detection of polygons~~
 *   ~~LX_Polygon: refactoring (calculateCentroid)~~
+*   Create a floating position (logical part)
+*   Create a float value object
 
 ### LX\_Device ###
 
@@ -146,9 +148,10 @@ In this specific case, the size is provided by the font~~
 
 ### LX\_Thread ###
 
-*   ~~Thread creation/synchronization (based on TinyThread++)~~
+*   Thread creation/synchronization
+*   Replace TinyThread++ with std::thread
 *   ~~Mutex, Condition variable~~
-*   ~~Go-like Channel, based on [channel-c](https://github.com/Gumichan01/channel-c)~~
+*   Go-like Channel improvement, based on [channel-c](https://github.com/Gumichan01/channel-c)
 
 ### LX\_FileSystem ###
 
@@ -175,5 +178,6 @@ In this specific case, the size is provided by the font~~
 LX\_Mixer improvement + new 2D rendering + Multithreading + File system + Full OpenGl support~~
 *   ~~Version 0.10: Music tag + 2D rendering refactoring + Event handling + Text edition (i18n)~~
 *   ~~Version 0.11: Remove some exceptions and flags + texture enhancement + new physics object~~
-*	Version 0.12: Better error handling + image effect(negative, greyscale) + 
+*	Version 0.12: Better error handling + image effect(negative, greyscale)
+*	Version 0.13: Multithreading implementation + LX\_Physics rebuild
 *	Version ????: Full OpenGL integration? + Network?
