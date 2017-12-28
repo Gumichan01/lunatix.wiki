@@ -178,6 +178,6 @@ In this specific case, the size is provided by the font~~
 LX\_Mixer improvement + new 2D rendering + Multithreading + File system + Full OpenGl support~~
 *   ~~Version 0.10: Music tag + 2D rendering refactoring + Event handling + Text edition (i18n)~~
 *   ~~Version 0.11: Remove some exceptions and flags + texture enhancement + new physics object~~
-*	Version 0.12: Better error handling + image effect(negative, greyscale)
-*	Version 0.13: Multithreading implementation + LX\_Physics rebuild
+*	~~Version 0.12: Better error handling + image effect(negative, greyscale)~~
+*	Version 0.13: Multithreading implementation + LX\_Physics rebuild + SDL 2.0.4
 *	Version ????: Full OpenGL integration? + Network?
