@@ -40,6 +40,6 @@
 *   ~~Version 0.10: Music tag + 2D rendering refactoring + Event handling + Text edition (i18n)~~
 *   ~~Version 0.11: Remove some exceptions and flags + texture enhancement + new physics object~~
 *	~~Version 0.12: Better error handling + image effect(negative, greyscale)~~
-*	Version 0.13: Texture rebuild + Multithreading implementation + LX\_Physics rebuild 
+*	Version 0.13: ~~Texture rebuild~~ + ~~Multithreading implementation~~ + LX\_Physics rebuild 
 *	Version 0.14: OpenGL Textures + SDL 2.0.4
 *	Version ????: Full OpenGL integration? + Network?
