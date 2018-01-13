@@ -31,8 +31,8 @@
 
 ### LX\_Thread ###
 
-*   Remove deprecation
-*   Replace TinyThread++ with std::thread
+*   ~~Remove deprecation~~
+*   ~~Replace TinyThread++ with std::thread~~
 
 
 ## Notes ##
