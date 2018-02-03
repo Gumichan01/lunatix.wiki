@@ -4,28 +4,31 @@
 
 ### Overall ###
 
-*   ~~C++11 standard support~~
 *   **Mac OS support**
 
 ### LX\_Graphics ###
 
- - ~~Add new Rendering functions
-→ [new 2D accelerated rendering support](https://wiki.libsdl.org/CategoryRender)~~
-*   ~~LX\_ShadedTextTexture: Const LX\_Colour in argument~~
 *	OpenGL texture (it will implements bind() and unbind())
 
-### LX\_Physics ###
+### LX_Time ###
 
-*   ~~Create a floating position (logical part)~~
-*   ~~Create a real AABB~~
-*   ~~Create a float value object~~
+*   Define a class that handle time in second/millisecond
+*   Define a class that can manipulate the time (a kind of clock)
 
+### Miscellaneous ###
+
+*   Rebuild LX_Log. It must be generic (types of log) and use templates.
+
+### Possible updates ###
+
+*   LX_Mixer:
+    * audio effect with [OpenAL Soft](https://github.com/kcat/openal-soft)
+    * audio recording with SDL2 or OpenAL Soft
+*   LX_Graphics:
+    * video playing with [TheoraPlay](https://icculus.org/theoraplay/)
 
 ## Notes ##
 
-*   ~~Version 0.10: Music tag + 2D rendering refactoring + Event handling + Text edition (i18n)~~
-*   ~~Version 0.11: Remove some exceptions and flags + texture enhancement + new physics object~~
-*	~~Version 0.12: Better error handling + image effect(negative, greyscale)~~
-*	Version 0.13: ~~Texture rebuild~~ + ~~Multithreading implementation~~ + LX\_Physics rebuild
-*	Version 0.14: OpenGL Textures + SDL 2.0.4
-*	Version ????: Full OpenGL integration? + Network?
+*	Version 0.13: ~~Texture rebuild~~ + ~~Multithreading implementation~~ + LX\_Physics rebuild ...
+*	Version 0.14: LX_Time/Log improvement + OpenGL Textures + SDL 2.0.4
+*	Version 0.15: LX_Mixer improvement + SDL 2.0.5
