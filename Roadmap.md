@@ -17,9 +17,9 @@
 
 ### Miscellaneous ###
 
-*   Rebuild LX_Log. It must be generic (types of log) and perhaps should use templates.
+*   **Experimental** Rebuild LX_Log as a class/generic function ?
 
-### Possible updates ###
+### **Experimental** Possible updates ###
 
 *   LX_Mixer:
     * audio effect with [OpenAL Soft](https://github.com/kcat/openal-soft)
@@ -27,8 +27,12 @@
 *   LX_Graphics:
     * video playing with [TheoraPlay](https://icculus.org/theoraplay/)
 
+**Requirements** : I must stabilize the new version
+
+### **Experimental** Possible updates ###
+	
 ## Notes ##
 
 *	Version 0.13: ~~Texture rebuild~~ + ~~Multithreading implementation~~ + LX\_Physics rebuild ...
-*	Version 0.14: LX_Time/Log improvement + OpenGL Textures + SDL 2.0.5
+*	Version 0.14: OpenGL Textures + Log improvement? + timer + syntax refactoring + SDL 2.0.5
 *	Version 0.15: LX_Mixer improvement + LX_Graphics
