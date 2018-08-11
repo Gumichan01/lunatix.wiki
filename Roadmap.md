@@ -6,9 +6,6 @@
 
 *   **Mac OS support**
 
-### LX\_Graphics ###
-
-*	OpenGL texture (it will implement bind() and unbind())
 
 ### LX_Time ###
 
@@ -29,10 +26,8 @@
 
 **Requirements** : I must stabilize the new version
 
-### **Experimental** Possible updates ###
 	
 ## Notes ##
 
-*	Version 0.13: ~~Texture rebuild~~ + ~~Multithreading implementation~~ + LX\_Physics rebuild ...
 *	Version 0.14: OpenGL Textures + Log improvement? + timer + syntax refactoring + SDL 2.0.5
-*	Version 0.15: LX_Mixer improvement + LX_Graphics
+*	Version 0.15: Mixer improvement
